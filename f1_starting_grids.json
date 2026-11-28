@@ -1,10 +1,10 @@
 {
   "header": "2026 F1 starting grids",
-  "generatedAtUtc": "2026-11-28T19:23:11.093Z",
+  "generatedAtUtc": "2026-11-28T20:53:04.900Z",
   "season": 2026,
   "upcoming": {
     "gridType": "race",
-    "provisional": true,
+    "provisional": false,
     "round": 20,
     "meetingKey": 1301,
     "meetingName": "Qatar Grand Prix",
@@ -114,22 +114,8 @@
         "qualifyingPosition": 6,
         "qualifyingDsq": false,
         "placesVsQualifying": 0,
-        "penalty": {
-          "places": 1,
-          "backOfGrid": false,
-          "pitLane": false,
-          "reason": "turn 14 incident with car 30",
-          "source": "fia",
-          "documents": [
-            {
-              "title": "Infringement - Car 3 - Turn 14 incident with Car 30",
-              "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_3_-_turn_14_incident_with_car_30_.pdf",
-              "decision": "A drop of one grid position for the next race in which the driver competes. One penalty point is imposed, making a total of 1 for the 12 month period.",
-              "session": "Free Practice 2"
-            }
-          ]
-        },
-        "note": "1 place grid penalty for turn 14 incident with car 30"
+        "penalty": null,
+        "note": null
       },
       {
         "position": 7,
@@ -188,32 +174,12 @@
         "teamName": "Racing Bulls",
         "teamColour": "#6C98FF",
         "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LIALAW01_Liam_Lawson/lialaw01.png.transform/1col/image.png",
-        "qualifyingLapTime": 83.127,
+        "qualifyingLapTime": 83.134,
         "qualifyingPosition": 10,
         "qualifyingDsq": false,
         "placesVsQualifying": 0,
-        "penalty": {
-          "places": 1,
-          "backOfGrid": true,
-          "pitLane": false,
-          "reason": "turn 14 incident with car 3, disqualification from qualifying",
-          "source": "fia",
-          "documents": [
-            {
-              "title": "Infringement - Car 30 - Turn 14 incident with Car 3",
-              "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_turn_14_incident_with_car_3_.pdf",
-              "decision": "A drop of one grid position for the next race in which the driver competes. One penalty point is imposed, making a total of 4 for the 12 month period.",
-              "session": "Free Practice 2"
-            },
-            {
-              "title": "Infringement - Car 30 - Technical nonconformity",
-              "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_technical_nonconformity.pdf",
-              "decision": "Car 30 is disqualified from the results of the Provisional Qualifying Classifications.",
-              "session": "Qualifying"
-            }
-          ]
-        },
-        "note": "1 place grid penalty for turn 14 incident with car 3 and disqualification from qualifying (starts from the back)"
+        "penalty": null,
+        "note": null
       },
       {
         "position": 11,
@@ -282,38 +248,22 @@
       {
         "position": 15,
         "positionLabel": "P15",
-        "driverNumber": 51,
-        "driverName": "Rafael CAMARA",
-        "nameAcronym": "CAM",
-        "teamName": "Haas F1 Team",
-        "teamColour": "#9C9FA2",
-        "headshotUrl": null,
-        "qualifyingLapTime": 83.863,
-        "qualifyingPosition": 15,
-        "qualifyingDsq": false,
-        "placesVsQualifying": 0,
-        "penalty": null,
-        "note": null
-      },
-      {
-        "position": 16,
-        "positionLabel": "P16",
         "driverNumber": 27,
         "driverName": "Nico HULKENBERG",
         "nameAcronym": "HUL",
         "teamName": "Audi",
         "teamColour": "#F50537",
         "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
-        "qualifyingLapTime": 83.867,
+        "qualifyingLapTime": 83.899,
         "qualifyingPosition": 16,
         "qualifyingDsq": false,
-        "placesVsQualifying": 0,
+        "placesVsQualifying": -1,
         "penalty": null,
         "note": null
       },
       {
-        "position": 17,
-        "positionLabel": "P17",
+        "position": 16,
+        "positionLabel": "P16",
         "driverNumber": 55,
         "driverName": "Carlos SAINZ",
         "nameAcronym": "SAI",
@@ -323,13 +273,13 @@
         "qualifyingLapTime": 84.37,
         "qualifyingPosition": 17,
         "qualifyingDsq": false,
-        "placesVsQualifying": 0,
+        "placesVsQualifying": -1,
         "penalty": null,
         "note": null
       },
       {
-        "position": 18,
-        "positionLabel": "P18",
+        "position": 17,
+        "positionLabel": "P17",
         "driverNumber": 23,
         "driverName": "Alexander ALBON",
         "nameAcronym": "ALB",
@@ -339,7 +289,23 @@
         "qualifyingLapTime": 84.552,
         "qualifyingPosition": 18,
         "qualifyingDsq": false,
-        "placesVsQualifying": 0,
+        "placesVsQualifying": -1,
+        "penalty": null,
+        "note": null
+      },
+      {
+        "position": 18,
+        "positionLabel": "P18",
+        "driverNumber": 51,
+        "driverName": "Rafael CAMARA",
+        "nameAcronym": "CAM",
+        "teamName": "Haas F1 Team",
+        "teamColour": "#9C9FA2",
+        "headshotUrl": null,
+        "qualifyingLapTime": 83.863,
+        "qualifyingPosition": 15,
+        "qualifyingDsq": false,
+        "placesVsQualifying": 3,
         "penalty": null,
         "note": null
       },
@@ -424,26 +390,6 @@
     ],
     "gridPenaltiesChecked": true,
     "penalties": [
-      {
-        "driverNumber": 3,
-        "driverName": "Max VERSTAPPEN",
-        "nameAcronym": "VER",
-        "qualifyingPosition": 6,
-        "gridPosition": 6,
-        "positionLabel": "P6",
-        "note": "1 place grid penalty for turn 14 incident with car 30",
-        "source": "fia"
-      },
-      {
-        "driverNumber": 30,
-        "driverName": "Liam LAWSON",
-        "nameAcronym": "LAW",
-        "qualifyingPosition": 10,
-        "gridPosition": 10,
-        "positionLabel": "P10",
-        "note": "1 place grid penalty for turn 14 incident with car 3 and disqualification from qualifying (starts from the back)",
-        "source": "fia"
-      },
       {
         "driverNumber": 77,
         "driverName": "Valtteri BOTTAS",
@@ -458,7 +404,7 @@
   },
   "latest": {
     "gridType": "race",
-    "provisional": true,
+    "provisional": false,
     "round": 20,
     "meetingKey": 1301,
     "meetingName": "Qatar Grand Prix",
@@ -568,22 +514,8 @@
         "qualifyingPosition": 6,
         "qualifyingDsq": false,
         "placesVsQualifying": 0,
-        "penalty": {
-          "places": 1,
-          "backOfGrid": false,
-          "pitLane": false,
-          "reason": "turn 14 incident with car 30",
-          "source": "fia",
-          "documents": [
-            {
-              "title": "Infringement - Car 3 - Turn 14 incident with Car 30",
-              "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_3_-_turn_14_incident_with_car_30_.pdf",
-              "decision": "A drop of one grid position for the next race in which the driver competes. One penalty point is imposed, making a total of 1 for the 12 month period.",
-              "session": "Free Practice 2"
-            }
-          ]
-        },
-        "note": "1 place grid penalty for turn 14 incident with car 30"
+        "penalty": null,
+        "note": null
       },
       {
         "position": 7,
@@ -642,32 +574,12 @@
         "teamName": "Racing Bulls",
         "teamColour": "#6C98FF",
         "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LIALAW01_Liam_Lawson/lialaw01.png.transform/1col/image.png",
-        "qualifyingLapTime": 83.127,
+        "qualifyingLapTime": 83.134,
         "qualifyingPosition": 10,
         "qualifyingDsq": false,
         "placesVsQualifying": 0,
-        "penalty": {
-          "places": 1,
-          "backOfGrid": true,
-          "pitLane": false,
-          "reason": "turn 14 incident with car 3, disqualification from qualifying",
-          "source": "fia",
-          "documents": [
-            {
-              "title": "Infringement - Car 30 - Turn 14 incident with Car 3",
-              "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_turn_14_incident_with_car_3_.pdf",
-              "decision": "A drop of one grid position for the next race in which the driver competes. One penalty point is imposed, making a total of 4 for the 12 month period.",
-              "session": "Free Practice 2"
-            },
-            {
-              "title": "Infringement - Car 30 - Technical nonconformity",
-              "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_technical_nonconformity.pdf",
-              "decision": "Car 30 is disqualified from the results of the Provisional Qualifying Classifications.",
-              "session": "Qualifying"
-            }
-          ]
-        },
-        "note": "1 place grid penalty for turn 14 incident with car 3 and disqualification from qualifying (starts from the back)"
+        "penalty": null,
+        "note": null
       },
       {
         "position": 11,
@@ -736,38 +648,22 @@
       {
         "position": 15,
         "positionLabel": "P15",
-        "driverNumber": 51,
-        "driverName": "Rafael CAMARA",
-        "nameAcronym": "CAM",
-        "teamName": "Haas F1 Team",
-        "teamColour": "#9C9FA2",
-        "headshotUrl": null,
-        "qualifyingLapTime": 83.863,
-        "qualifyingPosition": 15,
-        "qualifyingDsq": false,
-        "placesVsQualifying": 0,
-        "penalty": null,
-        "note": null
-      },
-      {
-        "position": 16,
-        "positionLabel": "P16",
         "driverNumber": 27,
         "driverName": "Nico HULKENBERG",
         "nameAcronym": "HUL",
         "teamName": "Audi",
         "teamColour": "#F50537",
         "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
-        "qualifyingLapTime": 83.867,
+        "qualifyingLapTime": 83.899,
         "qualifyingPosition": 16,
         "qualifyingDsq": false,
-        "placesVsQualifying": 0,
+        "placesVsQualifying": -1,
         "penalty": null,
         "note": null
       },
       {
-        "position": 17,
-        "positionLabel": "P17",
+        "position": 16,
+        "positionLabel": "P16",
         "driverNumber": 55,
         "driverName": "Carlos SAINZ",
         "nameAcronym": "SAI",
@@ -777,13 +673,13 @@
         "qualifyingLapTime": 84.37,
         "qualifyingPosition": 17,
         "qualifyingDsq": false,
-        "placesVsQualifying": 0,
+        "placesVsQualifying": -1,
         "penalty": null,
         "note": null
       },
       {
-        "position": 18,
-        "positionLabel": "P18",
+        "position": 17,
+        "positionLabel": "P17",
         "driverNumber": 23,
         "driverName": "Alexander ALBON",
         "nameAcronym": "ALB",
@@ -793,7 +689,23 @@
         "qualifyingLapTime": 84.552,
         "qualifyingPosition": 18,
         "qualifyingDsq": false,
-        "placesVsQualifying": 0,
+        "placesVsQualifying": -1,
+        "penalty": null,
+        "note": null
+      },
+      {
+        "position": 18,
+        "positionLabel": "P18",
+        "driverNumber": 51,
+        "driverName": "Rafael CAMARA",
+        "nameAcronym": "CAM",
+        "teamName": "Haas F1 Team",
+        "teamColour": "#9C9FA2",
+        "headshotUrl": null,
+        "qualifyingLapTime": 83.863,
+        "qualifyingPosition": 15,
+        "qualifyingDsq": false,
+        "placesVsQualifying": 3,
         "penalty": null,
         "note": null
       },
@@ -878,26 +790,6 @@
     ],
     "gridPenaltiesChecked": true,
     "penalties": [
-      {
-        "driverNumber": 3,
-        "driverName": "Max VERSTAPPEN",
-        "nameAcronym": "VER",
-        "qualifyingPosition": 6,
-        "gridPosition": 6,
-        "positionLabel": "P6",
-        "note": "1 place grid penalty for turn 14 incident with car 30",
-        "source": "fia"
-      },
-      {
-        "driverNumber": 30,
-        "driverName": "Liam LAWSON",
-        "nameAcronym": "LAW",
-        "qualifyingPosition": 10,
-        "gridPosition": 10,
-        "positionLabel": "P10",
-        "note": "1 place grid penalty for turn 14 incident with car 3 and disqualification from qualifying (starts from the back)",
-        "source": "fia"
-      },
       {
         "driverNumber": 77,
         "driverName": "Valtteri BOTTAS",
@@ -913,7 +805,7 @@
   "grids": [
     {
       "gridType": "race",
-      "provisional": true,
+      "provisional": false,
       "round": 20,
       "meetingKey": 1301,
       "meetingName": "Qatar Grand Prix",
@@ -1023,22 +915,8 @@
           "qualifyingPosition": 6,
           "qualifyingDsq": false,
           "placesVsQualifying": 0,
-          "penalty": {
-            "places": 1,
-            "backOfGrid": false,
-            "pitLane": false,
-            "reason": "turn 14 incident with car 30",
-            "source": "fia",
-            "documents": [
-              {
-                "title": "Infringement - Car 3 - Turn 14 incident with Car 30",
-                "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_3_-_turn_14_incident_with_car_30_.pdf",
-                "decision": "A drop of one grid position for the next race in which the driver competes. One penalty point is imposed, making a total of 1 for the 12 month period.",
-                "session": "Free Practice 2"
-              }
-            ]
-          },
-          "note": "1 place grid penalty for turn 14 incident with car 30"
+          "penalty": null,
+          "note": null
         },
         {
           "position": 7,
@@ -1097,32 +975,12 @@
           "teamName": "Racing Bulls",
           "teamColour": "#6C98FF",
           "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LIALAW01_Liam_Lawson/lialaw01.png.transform/1col/image.png",
-          "qualifyingLapTime": 83.127,
+          "qualifyingLapTime": 83.134,
           "qualifyingPosition": 10,
           "qualifyingDsq": false,
           "placesVsQualifying": 0,
-          "penalty": {
-            "places": 1,
-            "backOfGrid": true,
-            "pitLane": false,
-            "reason": "turn 14 incident with car 3, disqualification from qualifying",
-            "source": "fia",
-            "documents": [
-              {
-                "title": "Infringement - Car 30 - Turn 14 incident with Car 3",
-                "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_turn_14_incident_with_car_3_.pdf",
-                "decision": "A drop of one grid position for the next race in which the driver competes. One penalty point is imposed, making a total of 4 for the 12 month period.",
-                "session": "Free Practice 2"
-              },
-              {
-                "title": "Infringement - Car 30 - Technical nonconformity",
-                "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_technical_nonconformity.pdf",
-                "decision": "Car 30 is disqualified from the results of the Provisional Qualifying Classifications.",
-                "session": "Qualifying"
-              }
-            ]
-          },
-          "note": "1 place grid penalty for turn 14 incident with car 3 and disqualification from qualifying (starts from the back)"
+          "penalty": null,
+          "note": null
         },
         {
           "position": 11,
@@ -1191,38 +1049,22 @@
         {
           "position": 15,
           "positionLabel": "P15",
-          "driverNumber": 51,
-          "driverName": "Rafael CAMARA",
-          "nameAcronym": "CAM",
-          "teamName": "Haas F1 Team",
-          "teamColour": "#9C9FA2",
-          "headshotUrl": null,
-          "qualifyingLapTime": 83.863,
-          "qualifyingPosition": 15,
-          "qualifyingDsq": false,
-          "placesVsQualifying": 0,
-          "penalty": null,
-          "note": null
-        },
-        {
-          "position": 16,
-          "positionLabel": "P16",
           "driverNumber": 27,
           "driverName": "Nico HULKENBERG",
           "nameAcronym": "HUL",
           "teamName": "Audi",
           "teamColour": "#F50537",
           "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
-          "qualifyingLapTime": 83.867,
+          "qualifyingLapTime": 83.899,
           "qualifyingPosition": 16,
           "qualifyingDsq": false,
-          "placesVsQualifying": 0,
+          "placesVsQualifying": -1,
           "penalty": null,
           "note": null
         },
         {
-          "position": 17,
-          "positionLabel": "P17",
+          "position": 16,
+          "positionLabel": "P16",
           "driverNumber": 55,
           "driverName": "Carlos SAINZ",
           "nameAcronym": "SAI",
@@ -1232,13 +1074,13 @@
           "qualifyingLapTime": 84.37,
           "qualifyingPosition": 17,
           "qualifyingDsq": false,
-          "placesVsQualifying": 0,
+          "placesVsQualifying": -1,
           "penalty": null,
           "note": null
         },
         {
-          "position": 18,
-          "positionLabel": "P18",
+          "position": 17,
+          "positionLabel": "P17",
           "driverNumber": 23,
           "driverName": "Alexander ALBON",
           "nameAcronym": "ALB",
@@ -1248,7 +1090,23 @@
           "qualifyingLapTime": 84.552,
           "qualifyingPosition": 18,
           "qualifyingDsq": false,
-          "placesVsQualifying": 0,
+          "placesVsQualifying": -1,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 18,
+          "positionLabel": "P18",
+          "driverNumber": 51,
+          "driverName": "Rafael CAMARA",
+          "nameAcronym": "CAM",
+          "teamName": "Haas F1 Team",
+          "teamColour": "#9C9FA2",
+          "headshotUrl": null,
+          "qualifyingLapTime": 83.863,
+          "qualifyingPosition": 15,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 3,
           "penalty": null,
           "note": null
         },
@@ -1333,26 +1191,6 @@
       ],
       "gridPenaltiesChecked": true,
       "penalties": [
-        {
-          "driverNumber": 3,
-          "driverName": "Max VERSTAPPEN",
-          "nameAcronym": "VER",
-          "qualifyingPosition": 6,
-          "gridPosition": 6,
-          "positionLabel": "P6",
-          "note": "1 place grid penalty for turn 14 incident with car 30",
-          "source": "fia"
-        },
-        {
-          "driverNumber": 30,
-          "driverName": "Liam LAWSON",
-          "nameAcronym": "LAW",
-          "qualifyingPosition": 10,
-          "gridPosition": 10,
-          "positionLabel": "P10",
-          "note": "1 place grid penalty for turn 14 incident with car 3 and disqualification from qualifying (starts from the back)",
-          "source": "fia"
-        },
         {
           "driverNumber": 77,
           "driverName": "Valtteri BOTTAS",
