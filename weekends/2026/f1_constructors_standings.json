@@ -1,6 +1,6 @@
 {
   "header": "Constructors standings",
-  "generatedAtUtc": "2026-11-22T17:16:26.557Z",
+  "generatedAtUtc": "2026-11-29T19:11:31.046Z",
   "meta": {
     "seasonUsed": "2026",
     "source": "weekends/2026 (sessionResults) + f1_driver_standings.json",
@@ -9,35 +9,35 @@
   },
   "lastRace": {
     "season": "2026",
-    "round": "21",
-    "raceName": "Las Vegas Grand Prix",
-    "date": "2026-11-22",
+    "round": "22",
+    "raceName": "Qatar Grand Prix",
+    "date": "2026-11-29",
     "circuit": {
-      "name": "Las Vegas",
-      "locality": "Las Vegas",
-      "country": "United States"
+      "name": "Lusail",
+      "locality": "Lusail",
+      "country": "Qatar"
     },
     "winner": {
-      "firstName": "Max",
-      "lastName": "VERSTAPPEN",
-      "fullName": "Max VERSTAPPEN",
-      "code": "VER",
-      "team": "Red Bull"
+      "firstName": "Kimi",
+      "lastName": "ANTONELLI",
+      "fullName": "Kimi ANTONELLI",
+      "code": "ANT",
+      "team": "Mercedes"
     }
   },
   "constructors": [
     {
       "team": "Mercedes",
       "position": "P1",
-      "points": 666,
-      "wins": 12,
+      "points": 709,
+      "wins": 13,
       "driverCount": 2,
       "placeholder": false
     },
     {
       "team": "Ferrari",
       "position": "P2",
-      "points": 517,
+      "points": 531,
       "wins": 2,
       "driverCount": 2,
       "placeholder": false
@@ -45,7 +45,7 @@
     {
       "team": "Red Bull",
       "position": "P3",
-      "points": 440,
+      "points": 456,
       "wins": 4,
       "driverCount": 2,
       "placeholder": false
@@ -53,7 +53,7 @@
     {
       "team": "McLaren",
       "position": "P4",
-      "points": 431,
+      "points": 456,
       "wins": 3,
       "driverCount": 2,
       "placeholder": false
@@ -61,7 +61,7 @@
     {
       "team": "VCARB",
       "position": "P5",
-      "points": 114,
+      "points": 116,
       "wins": 0,
       "driverCount": 3,
       "placeholder": false
@@ -85,7 +85,7 @@
     {
       "team": "Audi",
       "position": "P8",
-      "points": 28,
+      "points": 29,
       "wins": 0,
       "driverCount": 2,
       "placeholder": false
