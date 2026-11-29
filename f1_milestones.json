@@ -1,7 +1,7 @@
 {
   "schema": "apex-milestones",
   "version": 1,
-  "generatedAt": "2026-11-28T20:53:08.476Z",
+  "generatedAt": "2026-11-29T15:40:14.304Z",
   "year": 2026,
   "throughRound": 19,
   "latestRace": "Las Vegas Grand Prix",
@@ -28,8 +28,8 @@
       "progress": 0.8,
       "status": "within_reach"
     },
-    "moreCount": 9,
-    "totalCount": 12
+    "moreCount": 10,
+    "totalCount": 13
   },
   "groups": [
     {
@@ -146,6 +146,22 @@
           "toGo": 2,
           "toGoLabel": "2 WINS",
           "progress": 0.6,
+          "status": "within_reach"
+        },
+        {
+          "id": "russell_poles_20",
+          "driverId": "russell",
+          "code": "RUS",
+          "name": "George Russell",
+          "team": "Mercedes",
+          "stat": "poles",
+          "label": "Pole positions",
+          "current": 18,
+          "target": 20,
+          "previousMilestone": 10,
+          "toGo": 2,
+          "toGoLabel": "2 POLES",
+          "progress": 0.8,
           "status": "within_reach"
         },
         {
@@ -653,7 +669,7 @@
       "team": "Mercedes",
       "career": {
         "wins": 8,
-        "poles": 17,
+        "poles": 18,
         "podiums": 32,
         "starts": 173
       },
@@ -661,7 +677,7 @@
         "starts": 21,
         "wins": 3,
         "podiums": 8,
-        "poles": 5
+        "poles": 6
       },
       "next": {
         "wins": {
@@ -671,8 +687,8 @@
         },
         "poles": {
           "target": 20,
-          "toGo": 3,
-          "reachable": false
+          "toGo": 2,
+          "reachable": true
         },
         "podiums": {
           "target": 50,
