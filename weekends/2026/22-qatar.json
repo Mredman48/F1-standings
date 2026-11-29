@@ -1,7 +1,7 @@
 {
   "header": "2026 Qatar GP weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-11-28T19:05:17.477Z",
+  "generatedAtUtc": "2026-11-29T00:46:21.368Z",
   "season": 2026,
   "round": 22,
   "meetingKey": 1301,
@@ -182,7 +182,432 @@
       "wildcard": "Norris"
     }
   },
-  "startingGrids": [],
+  "startingGrids": [
+    {
+      "gridType": "race",
+      "provisional": false,
+      "round": 22,
+      "meetingKey": 1301,
+      "meetingName": "Qatar Grand Prix",
+      "raceName": "Qatar Grand Prix",
+      "circuit": "Lusail",
+      "location": {
+        "locality": "Lusail",
+        "country": "Qatar"
+      },
+      "qualifyingSessionKey": 11424,
+      "qualifyingSessionName": "Qualifying",
+      "qualifyingDateStartUtc": "2026-11-28T18:00:00+00:00",
+      "raceSessionKey": 11428,
+      "raceDateStartUtc": "2026-11-29T16:00:00+00:00",
+      "raceCompleted": false,
+      "grid": [
+        {
+          "position": 1,
+          "positionLabel": "P1",
+          "driverNumber": 63,
+          "driverName": "George RUSSELL",
+          "nameAcronym": "RUS",
+          "teamName": "Mercedes",
+          "teamColour": "#00D7B6",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+          "qualifyingLapTime": 81.695,
+          "qualifyingPosition": 1,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 2,
+          "positionLabel": "P2",
+          "driverNumber": 12,
+          "driverName": "Kimi ANTONELLI",
+          "nameAcronym": "ANT",
+          "teamName": "Mercedes",
+          "teamColour": "#00D7B6",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/K/ANDANT01_Kimi_Antonelli/andant01.png.transform/1col/image.png",
+          "qualifyingLapTime": 81.823,
+          "qualifyingPosition": 2,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 3,
+          "positionLabel": "P3",
+          "driverNumber": 1,
+          "driverName": "Lando NORRIS",
+          "nameAcronym": "NOR",
+          "teamName": "McLaren",
+          "teamColour": "#F47600",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LANNOR01_Lando_Norris/lannor01.png.transform/1col/image.png",
+          "qualifyingLapTime": 82.175,
+          "qualifyingPosition": 3,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 4,
+          "positionLabel": "P4",
+          "driverNumber": 81,
+          "driverName": "Oscar PIASTRI",
+          "nameAcronym": "PIA",
+          "teamName": "McLaren",
+          "teamColour": "#F47600",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/O/OSCPIA01_Oscar_Piastri/oscpia01.png.transform/1col/image.png",
+          "qualifyingLapTime": 82.245,
+          "qualifyingPosition": 4,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 5,
+          "positionLabel": "P5",
+          "driverNumber": 6,
+          "driverName": "Isack HADJAR",
+          "nameAcronym": "HAD",
+          "teamName": "Red Bull Racing",
+          "teamColour": "#4781D7",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/I/ISAHAD01_Isack_Hadjar/isahad01.png.transform/1col/image.png",
+          "qualifyingLapTime": 82.291,
+          "qualifyingPosition": 5,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 6,
+          "positionLabel": "P6",
+          "driverNumber": 3,
+          "driverName": "Max VERSTAPPEN",
+          "nameAcronym": "VER",
+          "teamName": "Red Bull Racing",
+          "teamColour": "#4781D7",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/M/MAXVER01_Max_Verstappen/maxver01.png.transform/1col/image.png",
+          "qualifyingLapTime": 82.332,
+          "qualifyingPosition": 6,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 7,
+          "positionLabel": "P7",
+          "driverNumber": 16,
+          "driverName": "Charles LECLERC",
+          "nameAcronym": "LEC",
+          "teamName": "Ferrari",
+          "teamColour": "#ED1131",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
+          "qualifyingLapTime": 82.955,
+          "qualifyingPosition": 7,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 8,
+          "positionLabel": "P8",
+          "driverNumber": 41,
+          "driverName": "Arvid LINDBLAD",
+          "nameAcronym": "LIN",
+          "teamName": "Racing Bulls",
+          "teamColour": "#6C98FF",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/A/ARVLIN01_Arvid_Lindblad/arvlin01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.032,
+          "qualifyingPosition": 8,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 9,
+          "positionLabel": "P9",
+          "driverNumber": 44,
+          "driverName": "Lewis HAMILTON",
+          "nameAcronym": "HAM",
+          "teamName": "Ferrari",
+          "teamColour": "#ED1131",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LEWHAM01_Lewis_Hamilton/lewham01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.108,
+          "qualifyingPosition": 9,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 10,
+          "positionLabel": "P10",
+          "driverNumber": 30,
+          "driverName": "Liam LAWSON",
+          "nameAcronym": "LAW",
+          "teamName": "Racing Bulls",
+          "teamColour": "#6C98FF",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LIALAW01_Liam_Lawson/lialaw01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.134,
+          "qualifyingPosition": 10,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 11,
+          "positionLabel": "P11",
+          "driverNumber": 87,
+          "driverName": "Oliver BEARMAN",
+          "nameAcronym": "BEA",
+          "teamName": "Haas F1 Team",
+          "teamColour": "#9C9FA2",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/O/OLIBEA01_Oliver_Bearman/olibea01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.367,
+          "qualifyingPosition": 11,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 12,
+          "positionLabel": "P12",
+          "driverNumber": 10,
+          "driverName": "Pierre GASLY",
+          "nameAcronym": "GAS",
+          "teamName": "Alpine",
+          "teamColour": "#00A1E8",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/P/PIEGAS01_Pierre_Gasly/piegas01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.568,
+          "qualifyingPosition": 12,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 13,
+          "positionLabel": "P13",
+          "driverNumber": 5,
+          "driverName": "Gabriel BORTOLETO",
+          "nameAcronym": "BOR",
+          "teamName": "Audi",
+          "teamColour": "#F50537",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GABBOR01_Gabriel_Bortoleto/gabbor01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.654,
+          "qualifyingPosition": 13,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 14,
+          "positionLabel": "P14",
+          "driverNumber": 43,
+          "driverName": "Franco COLAPINTO",
+          "nameAcronym": "COL",
+          "teamName": "Alpine",
+          "teamColour": "#00A1E8",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/F/FRACOL01_Franco_Colapinto/fracol01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.659,
+          "qualifyingPosition": 14,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 15,
+          "positionLabel": "P15",
+          "driverNumber": 27,
+          "driverName": "Nico HULKENBERG",
+          "nameAcronym": "HUL",
+          "teamName": "Audi",
+          "teamColour": "#F50537",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
+          "qualifyingLapTime": 83.899,
+          "qualifyingPosition": 16,
+          "qualifyingDsq": false,
+          "placesVsQualifying": -1,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 16,
+          "positionLabel": "P16",
+          "driverNumber": 55,
+          "driverName": "Carlos SAINZ",
+          "nameAcronym": "SAI",
+          "teamName": "Williams",
+          "teamColour": "#1868DB",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/C/CARSAI01_Carlos_Sainz/carsai01.png.transform/1col/image.png",
+          "qualifyingLapTime": 84.37,
+          "qualifyingPosition": 17,
+          "qualifyingDsq": false,
+          "placesVsQualifying": -1,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 17,
+          "positionLabel": "P17",
+          "driverNumber": 23,
+          "driverName": "Alexander ALBON",
+          "nameAcronym": "ALB",
+          "teamName": "Williams",
+          "teamColour": "#1868DB",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/A/ALEALB01_Alexander_Albon/alealb01.png.transform/1col/image.png",
+          "qualifyingLapTime": 84.552,
+          "qualifyingPosition": 18,
+          "qualifyingDsq": false,
+          "placesVsQualifying": -1,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 18,
+          "positionLabel": "P18",
+          "driverNumber": 51,
+          "driverName": "Rafael CAMARA",
+          "nameAcronym": "CAM",
+          "teamName": "Haas F1 Team",
+          "teamColour": "#9C9FA2",
+          "headshotUrl": null,
+          "qualifyingLapTime": 83.863,
+          "qualifyingPosition": 15,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 3,
+          "penalty": {
+            "places": 3,
+            "backOfGrid": false,
+            "pitLane": false,
+            "reason": "impeding",
+            "source": "fia",
+            "documents": [
+              {
+                "title": "Infringement - Car 51 - Unnecessarily impeding of Car 5",
+                "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf",
+                "decision": "Drop of 3 grid positions for the next Race in which the driver participates.",
+                "session": "Qualifying"
+              }
+            ]
+          },
+          "note": "3 place grid penalty for impeding"
+        },
+        {
+          "position": 19,
+          "positionLabel": "P19",
+          "driverNumber": 14,
+          "driverName": "Fernando ALONSO",
+          "nameAcronym": "ALO",
+          "teamName": "Aston Martin",
+          "teamColour": "#229971",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/F/FERALO01_Fernando_Alonso/feralo01.png.transform/1col/image.png",
+          "qualifyingLapTime": 84.71,
+          "qualifyingPosition": 19,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 20,
+          "positionLabel": "P20",
+          "driverNumber": 18,
+          "driverName": "Lance STROLL",
+          "nameAcronym": "STR",
+          "teamName": "Aston Martin",
+          "teamColour": "#229971",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LANSTR01_Lance_Stroll/lanstr01.png.transform/1col/image.png",
+          "qualifyingLapTime": 85.25,
+          "qualifyingPosition": 20,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 21,
+          "positionLabel": "P21",
+          "driverNumber": 77,
+          "driverName": "Valtteri BOTTAS",
+          "nameAcronym": "BOT",
+          "teamName": "Cadillac",
+          "teamColour": "#909090",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/V/VALBOT01_Valtteri_Bottas/valbot01.png.transform/1col/image.png",
+          "qualifyingLapTime": 85.363,
+          "qualifyingPosition": 21,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": null,
+          "note": null
+        },
+        {
+          "position": 22,
+          "positionLabel": "P22",
+          "driverNumber": 11,
+          "driverName": "Sergio PEREZ",
+          "nameAcronym": "PER",
+          "teamName": "Cadillac",
+          "teamColour": "#909090",
+          "headshotUrl": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/S/SERPER01_Sergio_Perez/serper01.png.transform/1col/image.png",
+          "qualifyingLapTime": 85.799,
+          "qualifyingPosition": 22,
+          "qualifyingDsq": false,
+          "placesVsQualifying": 0,
+          "penalty": {
+            "places": 5,
+            "backOfGrid": false,
+            "pitLane": false,
+            "reason": "causing a collision",
+            "source": "fia",
+            "documents": [
+              {
+                "title": "Infringement - Car 11 - Causing a collision with Car 51",
+                "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_infringement_-_car_11_-_causing_a_collision_with_car_51.pdf",
+                "decision": "Drop of 5 grid positions for the next Race in which the driver participates.",
+                "session": "Race"
+              }
+            ]
+          },
+          "note": "5 place grid penalty for causing a collision"
+        }
+      ],
+      "gridPenaltiesChecked": true,
+      "penalties": [
+        {
+          "driverNumber": 51,
+          "driverName": "Rafael CAMARA",
+          "nameAcronym": "CAM",
+          "qualifyingPosition": 15,
+          "gridPosition": 18,
+          "positionLabel": "P18",
+          "note": "3 place grid penalty for impeding",
+          "source": "fia"
+        },
+        {
+          "driverNumber": 11,
+          "driverName": "Sergio PEREZ",
+          "nameAcronym": "PER",
+          "qualifyingPosition": 22,
+          "gridPosition": 22,
+          "positionLabel": "P22",
+          "note": "5 place grid penalty for causing a collision",
+          "source": "fia"
+        }
+      ]
+    }
+  ],
   "penaltyDocs": {
     "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_6_-_unsafe_act.pdf": {
       "none": true,
@@ -191,6 +616,22 @@
       "session": "Free Practice 1",
       "title": "Infringement - Car 6 - Unsafe act",
       "publishedAt": "2026-11-27T16:23:00.000Z"
+    },
+    "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf": {
+      "driverNumber": 51,
+      "driverName": "Rafael Camara",
+      "places": 3,
+      "backOfGrid": false,
+      "pitLane": false,
+      "disqualifiedFromQualifying": false,
+      "appliesTo": "race",
+      "session": "Qualifying",
+      "reason": "impeding",
+      "decision": "Drop of 3 grid positions for the next Race in which the driver participates.",
+      "title": "Infringement - Car 51 - Unnecessarily impeding of Car 5",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "parserVersion": 10
     }
   },
   "sessionResults": [
@@ -1472,12 +1913,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 81.695,
-            "q2": null,
-            "q3": null,
+            "q1": 82.557,
+            "q2": 82.079,
+            "q3": 81.695,
             "bestQualifyingTime": 81.695
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0,
+            0,
+            0
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1495,12 +1940,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 81.823,
-            "q2": null,
-            "q3": null,
+            "q1": 82.708,
+            "q2": 82.373,
+            "q3": 81.823,
             "bestQualifyingTime": 81.823
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.151,
+            0.294,
+            0.128
+          ],
           "laps": 15,
           "points": null,
           "sessionKey": 11424,
@@ -1518,12 +1967,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 82.175,
-            "q2": null,
-            "q3": null,
+            "q1": 82.993,
+            "q2": 82.54,
+            "q3": 82.175,
             "bestQualifyingTime": 82.175
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.436,
+            0.461,
+            0.48
+          ],
           "laps": 15,
           "points": null,
           "sessionKey": 11424,
@@ -1541,12 +1994,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 82.245,
-            "q2": null,
-            "q3": null,
+            "q1": 83.165,
+            "q2": 82.615,
+            "q3": 82.245,
             "bestQualifyingTime": 82.245
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.608,
+            0.536,
+            0.55
+          ],
           "laps": 15,
           "points": null,
           "sessionKey": 11424,
@@ -1564,12 +2021,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 82.291,
-            "q2": null,
-            "q3": null,
+            "q1": 82.858,
+            "q2": 82.344,
+            "q3": 82.291,
             "bestQualifyingTime": 82.291
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.301,
+            0.265,
+            0.596
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1587,12 +2048,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 82.332,
-            "q2": null,
-            "q3": null,
+            "q1": 82.833,
+            "q2": 82.435,
+            "q3": 82.332,
             "bestQualifyingTime": 82.332
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.276,
+            0.356,
+            0.637
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1610,12 +2075,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 82.955,
-            "q2": null,
-            "q3": null,
+            "q1": 83.369,
+            "q2": 83.005,
+            "q3": 82.955,
             "bestQualifyingTime": 82.955
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.812,
+            0.926,
+            1.26
+          ],
           "laps": 18,
           "points": null,
           "sessionKey": 11424,
@@ -1633,12 +2102,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.032,
-            "q2": null,
-            "q3": null,
+            "q1": 83.438,
+            "q2": 83.071,
+            "q3": 83.032,
             "bestQualifyingTime": 83.032
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.881,
+            0.992,
+            1.337
+          ],
           "laps": 15,
           "points": null,
           "sessionKey": 11424,
@@ -1656,12 +2129,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.108,
-            "q2": null,
-            "q3": null,
+            "q1": 83.55,
+            "q2": 83.118,
+            "q3": 83.108,
             "bestQualifyingTime": 83.108
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            0.993,
+            1.039,
+            1.413
+          ],
           "laps": 18,
           "points": null,
           "sessionKey": 11424,
@@ -1679,12 +2156,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.127,
-            "q2": null,
-            "q3": null,
+            "q1": 84.1,
+            "q2": 83.127,
+            "q3": 83.134,
             "bestQualifyingTime": 83.127
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.543,
+            1.048,
+            1.439
+          ],
           "laps": 15,
           "points": null,
           "sessionKey": 11424,
@@ -1702,12 +2183,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.367,
-            "q2": null,
+            "q1": 83.819,
+            "q2": 83.367,
             "q3": null,
             "bestQualifyingTime": 83.367
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.262,
+            1.288,
+            null
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1725,12 +2210,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.568,
-            "q2": null,
+            "q1": 83.675,
+            "q2": 83.568,
             "q3": null,
             "bestQualifyingTime": 83.568
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.118,
+            1.489,
+            null
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1748,12 +2237,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.654,
-            "q2": null,
+            "q1": 83.985,
+            "q2": 83.654,
             "q3": null,
             "bestQualifyingTime": 83.654
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.428,
+            1.575,
+            null
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1771,12 +2264,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.659,
-            "q2": null,
+            "q1": 84.274,
+            "q2": 83.659,
             "q3": null,
             "bestQualifyingTime": 83.659
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.717,
+            1.58,
+            null
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1794,12 +2291,16 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 83.863,
-            "q2": null,
+            "q1": 84.026,
+            "q2": 83.863,
             "q3": null,
             "bestQualifyingTime": 83.863
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.469,
+            1.784,
+            null
+          ],
           "laps": 15,
           "points": null,
           "sessionKey": 11424,
@@ -1818,11 +2319,15 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 83.867,
-            "q2": null,
+            "q2": 83.899,
             "q3": null,
             "bestQualifyingTime": 83.867
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.31,
+            1.82,
+            null
+          ],
           "laps": 12,
           "points": null,
           "sessionKey": 11424,
@@ -1845,7 +2350,11 @@
             "q3": null,
             "bestQualifyingTime": 84.37
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.813,
+            null,
+            null
+          ],
           "laps": 9,
           "points": null,
           "sessionKey": 11424,
@@ -1868,7 +2377,11 @@
             "q3": null,
             "bestQualifyingTime": 84.552
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            1.995,
+            null,
+            null
+          ],
           "laps": 9,
           "points": null,
           "sessionKey": 11424,
@@ -1891,7 +2404,11 @@
             "q3": null,
             "bestQualifyingTime": 84.71
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            2.153,
+            null,
+            null
+          ],
           "laps": 9,
           "points": null,
           "sessionKey": 11424,
@@ -1914,7 +2431,11 @@
             "q3": null,
             "bestQualifyingTime": 85.25
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            2.693,
+            null,
+            null
+          ],
           "laps": 9,
           "points": null,
           "sessionKey": 11424,
@@ -1937,7 +2458,11 @@
             "q3": null,
             "bestQualifyingTime": 85.363
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            2.806,
+            null,
+            null
+          ],
           "laps": 9,
           "points": null,
           "sessionKey": 11424,
@@ -1960,7 +2485,11 @@
             "q3": null,
             "bestQualifyingTime": 85.799
           },
-          "gapToLeader": null,
+          "gapToLeader": [
+            3.242,
+            null,
+            null
+          ],
           "laps": 9,
           "points": null,
           "sessionKey": 11424,
