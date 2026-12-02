@@ -128,7 +128,15 @@
       "raceName": "Abu Dhabi Grand Prix"
     }
   },
-  "previousWinner": null,
+  "previousWinner": {
+    "round": 23,
+    "raceName": "Abu Dhabi Grand Prix",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "previousWinner": "Max Verstappen",
+    "constructor": "Red Bull Racing",
+    "date": "2025-12-07"
+  },
   "tyreInfo": {
     "round": 23,
     "raceSlug": "abu-dhabi",
