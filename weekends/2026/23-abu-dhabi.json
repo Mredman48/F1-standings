@@ -1,7 +1,7 @@
 {
   "header": "2026 Abu Dhabi GP weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T11:11:10.996Z",
+  "generatedAtUtc": "2026-12-04T14:08:27.188Z",
   "season": 2026,
   "round": 23,
   "meetingKey": 1302,
@@ -599,6 +599,25 @@
           "meetingKey": 1302
         }
       ]
+    },
+    {
+      "eventType": "fp2",
+      "sessionKey": 11430,
+      "meetingKey": 1302,
+      "meetingName": "Abu Dhabi Grand Prix",
+      "raceName": "Abu Dhabi Grand Prix",
+      "sessionName": "Practice 2",
+      "officialName": "Practice 2",
+      "round": 23,
+      "dateStartUtc": "2026-12-04T13:00:00+00:00",
+      "dateEndUtc": "2026-12-04T14:00:00+00:00",
+      "date": "2026-12-04",
+      "circuit": "Yas Marina Circuit",
+      "location": {
+        "locality": "Yas Marina",
+        "country": "United Arab Emirates"
+      },
+      "drivers": []
     }
   ],
   "raceStrategy": [],
