@@ -1,7 +1,7 @@
 {
   "header": "2026 Abu Dhabi GP weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-11-12T06:12:48.070Z",
+  "generatedAtUtc": "2026-12-04T00:09:40.152Z",
   "season": 2026,
   "round": 23,
   "meetingKey": 1302,
@@ -129,12 +129,12 @@
     }
   },
   "previousWinner": {
-    "round": 23,
+    "round": 24,
     "raceName": "Abu Dhabi Grand Prix",
     "city": "Abu Dhabi",
-    "country": "United Arab Emirates",
+    "country": "UAE",
     "previousWinner": "Max Verstappen",
-    "constructor": "Red Bull Racing",
+    "constructor": "Red Bull",
     "date": "2025-12-07"
   },
   "tyreInfo": {
@@ -187,7 +187,14 @@
   "raceStrategy": [],
   "raceRecap": null,
   "meta": {
-    "fia": {},
-    "final": {}
-  }
+    "fia": {
+      "eventName": "Abu Dhabi Grand Prix"
+    },
+    "final": {
+      "weekend": null
+    },
+    "buildVersion": "2026-10-31.1"
+  },
+  "lockedSections": [],
+  "locked": false
 }
