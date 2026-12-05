@@ -1,6 +1,6 @@
 {
   "header": "2026 F1 all session results",
-  "generatedAtUtc": "2026-12-05T14:05:43.819Z",
+  "generatedAtUtc": "2026-12-05T14:23:51.713Z",
   "season": 2026,
   "events": [
     {
@@ -51970,16 +51970,12 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 94.684,
-            "q2": 95.086,
-            "q3": 93.893,
+            "q1": 93.893,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 93.893
           },
-          "gapToLeader": [
-            0.02,
-            0.692,
-            0
-          ],
+          "gapToLeader": null,
           "laps": 26,
           "points": null,
           "sessionKey": 11416,
@@ -51997,16 +51993,12 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.264,
-            "q2": 94.394,
-            "q3": 94.151,
+            "q1": 94.151,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.151
           },
-          "gapToLeader": [
-            0.6,
-            0,
-            0.258
-          ],
+          "gapToLeader": null,
           "laps": 21,
           "points": null,
           "sessionKey": 11416,
@@ -52024,16 +52016,12 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 94.664,
-            "q2": 94.617,
-            "q3": 94.224,
+            "q1": 94.224,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.224
           },
-          "gapToLeader": [
-            0,
-            0.223,
-            0.331
-          ],
+          "gapToLeader": null,
           "laps": 26,
           "points": null,
           "sessionKey": 11416,
@@ -52051,25 +52039,21 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.109,
-            "q2": 94.766,
-            "q3": 94.244,
+            "q1": 94.244,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.244
           },
-          "gapToLeader": [
-            0.445,
-            0.372,
-            0.351
-          ],
+          "gapToLeader": null,
           "laps": 21,
           "points": null,
           "sessionKey": 11416,
           "meetingKey": 1300
         },
         {
-          "driverNumber": 6,
-          "driverName": "Isack HADJAR",
-          "teamName": "Red Bull Racing",
+          "driverNumber": 10,
+          "driverName": "Pierre GASLY",
+          "teamName": "Alpine",
           "position": "P5",
           "positionRank": 5,
           "classifiedPosition": 5,
@@ -52078,16 +52062,35 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.413,
-            "q2": 95.064,
-            "q3": 94.592,
+            "q1": 94.559,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 94.559
+          },
+          "gapToLeader": null,
+          "laps": 24,
+          "points": null,
+          "sessionKey": 11416,
+          "meetingKey": 1300
+        },
+        {
+          "driverNumber": 6,
+          "driverName": "Isack HADJAR",
+          "teamName": "Red Bull Racing",
+          "position": "P6",
+          "positionRank": 6,
+          "classifiedPosition": 6,
+          "dnf": false,
+          "dns": false,
+          "dsq": false,
+          "duration": null,
+          "qualifyingTimes": {
+            "q1": 94.592,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.592
           },
-          "gapToLeader": [
-            0.749,
-            0.67,
-            0.699
-          ],
+          "gapToLeader": null,
           "laps": 22,
           "points": null,
           "sessionKey": 11416,
@@ -52097,24 +52100,20 @@
           "driverNumber": 41,
           "driverName": "Arvid LINDBLAD",
           "teamName": "Racing Bulls",
-          "position": "P6",
-          "positionRank": 6,
-          "classifiedPosition": 6,
+          "position": "P7",
+          "positionRank": 7,
+          "classifiedPosition": 7,
           "dnf": false,
           "dns": false,
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.456,
-            "q2": 94.963,
-            "q3": 94.668,
+            "q1": 94.668,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.668
           },
-          "gapToLeader": [
-            0.792,
-            0.569,
-            0.775
-          ],
+          "gapToLeader": null,
           "laps": 25,
           "points": null,
           "sessionKey": 11416,
@@ -52124,33 +52123,6 @@
           "driverNumber": 81,
           "driverName": "Oscar PIASTRI",
           "teamName": "McLaren",
-          "position": "P7",
-          "positionRank": 7,
-          "classifiedPosition": 7,
-          "dnf": false,
-          "dns": false,
-          "dsq": false,
-          "duration": null,
-          "qualifyingTimes": {
-            "q1": 95.491,
-            "q2": 94.763,
-            "q3": 94.899,
-            "bestQualifyingTime": 94.763
-          },
-          "gapToLeader": [
-            0.827,
-            0.369,
-            1.006
-          ],
-          "laps": 24,
-          "points": null,
-          "sessionKey": 11416,
-          "meetingKey": 1300
-        },
-        {
-          "driverNumber": 30,
-          "driverName": "Liam LAWSON",
-          "teamName": "Racing Bulls",
           "position": "P8",
           "positionRank": 8,
           "classifiedPosition": 8,
@@ -52159,43 +52131,12 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.489,
-            "q2": 95.048,
-            "q3": 95.09,
-            "bestQualifyingTime": 95.048
+            "q1": 94.763,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 94.763
           },
-          "gapToLeader": [
-            0.825,
-            0.654,
-            1.197
-          ],
-          "laps": 25,
-          "points": null,
-          "sessionKey": 11416,
-          "meetingKey": 1300
-        },
-        {
-          "driverNumber": 10,
-          "driverName": "Pierre GASLY",
-          "teamName": "Alpine",
-          "position": "P9",
-          "positionRank": 9,
-          "classifiedPosition": 9,
-          "dnf": false,
-          "dns": false,
-          "dsq": false,
-          "duration": null,
-          "qualifyingTimes": {
-            "q1": 95.718,
-            "q2": 94.559,
-            "q3": 95.105,
-            "bestQualifyingTime": 94.559
-          },
-          "gapToLeader": [
-            1.054,
-            0.165,
-            1.212
-          ],
+          "gapToLeader": null,
           "laps": 24,
           "points": null,
           "sessionKey": 11416,
@@ -52205,24 +52146,20 @@
           "driverNumber": 43,
           "driverName": "Franco COLAPINTO",
           "teamName": "Alpine",
-          "position": "P10",
-          "positionRank": 10,
-          "classifiedPosition": 10,
+          "position": "P9",
+          "positionRank": 9,
+          "classifiedPosition": 9,
           "dnf": false,
           "dns": false,
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.93,
-            "q2": 94.982,
-            "q3": 95.314,
+            "q1": 94.982,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.982
           },
-          "gapToLeader": [
-            1.266,
-            0.588,
-            1.421
-          ],
+          "gapToLeader": null,
           "laps": 23,
           "points": null,
           "sessionKey": 11416,
@@ -52232,6 +52169,29 @@
           "driverNumber": 16,
           "driverName": "Charles LECLERC",
           "teamName": "Ferrari",
+          "position": "P10",
+          "positionRank": 10,
+          "classifiedPosition": 10,
+          "dnf": false,
+          "dns": false,
+          "dsq": false,
+          "duration": null,
+          "qualifyingTimes": {
+            "q1": 95.04,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.04
+          },
+          "gapToLeader": null,
+          "laps": 17,
+          "points": null,
+          "sessionKey": 11416,
+          "meetingKey": 1300
+        },
+        {
+          "driverNumber": 30,
+          "driverName": "Liam LAWSON",
+          "teamName": "Racing Bulls",
           "position": "P11",
           "positionRank": 11,
           "classifiedPosition": 11,
@@ -52240,17 +52200,13 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.04,
-            "q2": 95.197,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.048,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.048
           },
-          "gapToLeader": [
-            0.376,
-            0.803,
-            null
-          ],
-          "laps": 17,
+          "gapToLeader": null,
+          "laps": 25,
           "points": null,
           "sessionKey": 11416,
           "meetingKey": 1300
@@ -52267,16 +52223,12 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.743,
-            "q2": 95.253,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.253,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.253
           },
-          "gapToLeader": [
-            1.079,
-            0.859,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 18,
           "points": null,
           "sessionKey": 11416,
@@ -52294,16 +52246,12 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.71,
-            "q2": 95.46,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.46,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.46
           },
-          "gapToLeader": [
-            1.046,
-            1.066,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 16,
           "points": null,
           "sessionKey": 11416,
@@ -52322,15 +52270,34 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 95.588,
-            "q2": 95.641,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.588
           },
-          "gapToLeader": [
-            0.924,
-            1.247,
-            null
-          ],
+          "gapToLeader": null,
+          "laps": 18,
+          "points": null,
+          "sessionKey": 11416,
+          "meetingKey": 1300
+        },
+        {
+          "driverNumber": 23,
+          "driverName": "Alexander ALBON",
+          "teamName": "Williams",
+          "position": "P15",
+          "positionRank": 15,
+          "classifiedPosition": 15,
+          "dnf": false,
+          "dns": false,
+          "dsq": false,
+          "duration": null,
+          "qualifyingTimes": {
+            "q1": 95.856,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.856
+          },
+          "gapToLeader": null,
           "laps": 18,
           "points": null,
           "sessionKey": 11416,
@@ -52340,33 +52307,6 @@
           "driverNumber": 5,
           "driverName": "Gabriel BORTOLETO",
           "teamName": "Audi",
-          "position": "P15",
-          "positionRank": 15,
-          "classifiedPosition": 15,
-          "dnf": false,
-          "dns": false,
-          "dsq": false,
-          "duration": null,
-          "qualifyingTimes": {
-            "q1": 96.149,
-            "q2": 95.993,
-            "q3": 0,
-            "bestQualifyingTime": 0
-          },
-          "gapToLeader": [
-            1.485,
-            1.599,
-            null
-          ],
-          "laps": 12,
-          "points": null,
-          "sessionKey": 11416,
-          "meetingKey": 1300
-        },
-        {
-          "driverNumber": 23,
-          "driverName": "Alexander ALBON",
-          "teamName": "Williams",
           "position": "P16",
           "positionRank": 16,
           "classifiedPosition": 16,
@@ -52375,17 +52315,13 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.856,
-            "q2": 96.125,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.993,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.993
           },
-          "gapToLeader": [
-            1.192,
-            1.731,
-            null
-          ],
-          "laps": 18,
+          "gapToLeader": null,
+          "laps": 12,
           "points": null,
           "sessionKey": 11416,
           "meetingKey": 1300
@@ -52403,15 +52339,11 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 96.22,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 96.22
           },
-          "gapToLeader": [
-            1.556,
-            null,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 9,
           "points": null,
           "sessionKey": 11416,
@@ -52430,15 +52362,11 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 97.383,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.383
           },
-          "gapToLeader": [
-            2.719,
-            null,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 11,
           "points": null,
           "sessionKey": 11416,
@@ -52457,15 +52385,11 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 97.4,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.4
           },
-          "gapToLeader": [
-            2.736,
-            null,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 10,
           "points": null,
           "sessionKey": 11416,
@@ -52484,15 +52408,11 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 97.55,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.55
           },
-          "gapToLeader": [
-            2.886,
-            null,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 10,
           "points": null,
           "sessionKey": 11416,
@@ -52511,15 +52431,11 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 97.601,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.601
           },
-          "gapToLeader": [
-            2.937,
-            null,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 11,
           "points": null,
           "sessionKey": 11416,
@@ -52529,24 +52445,20 @@
           "driverNumber": 87,
           "driverName": null,
           "teamName": null,
-          "position": "-",
-          "positionRank": null,
-          "classifiedPosition": null,
+          "position": "P22",
+          "positionRank": 22,
+          "classifiedPosition": 22,
           "dnf": false,
           "dns": false,
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
             "q1": 108.005,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 108.005
           },
-          "gapToLeader": [
-            13.341,
-            null,
-            null
-          ],
+          "gapToLeader": null,
           "laps": 8,
           "points": null,
           "sessionKey": 11416,
@@ -52584,9 +52496,9 @@
           "dsq": false,
           "duration": 5259.624,
           "qualifyingTimes": {
-            "q1": 95.264,
-            "q2": 94.394,
-            "q3": 94.151,
+            "q1": 94.151,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.151
           },
           "gapToLeader": 0,
@@ -52610,9 +52522,9 @@
           "dsq": false,
           "duration": 5260.263,
           "qualifyingTimes": {
-            "q1": 95.109,
-            "q2": 94.766,
-            "q3": 94.244,
+            "q1": 94.244,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.244
           },
           "gapToLeader": 0.639,
@@ -52636,9 +52548,9 @@
           "dsq": false,
           "duration": 5261.153,
           "qualifyingTimes": {
-            "q1": 95.491,
-            "q2": 94.763,
-            "q3": 94.899,
+            "q1": 94.763,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.763
           },
           "gapToLeader": 1.529,
@@ -52646,8 +52558,8 @@
           "points": 15,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P7",
-          "startPositionRank": 7,
+          "startPosition": "P8",
+          "startPositionRank": 8,
           "qualifyingLapTime": 94.763
         },
         {
@@ -52662,9 +52574,9 @@
           "dsq": false,
           "duration": 5262.198,
           "qualifyingTimes": {
-            "q1": 94.684,
-            "q2": 95.086,
-            "q3": 93.893,
+            "q1": 93.893,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 93.893
           },
           "gapToLeader": 2.574,
@@ -52688,9 +52600,9 @@
           "dsq": false,
           "duration": 5262.551,
           "qualifyingTimes": {
-            "q1": 95.718,
-            "q2": 94.559,
-            "q3": 95.105,
+            "q1": 94.559,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.559
           },
           "gapToLeader": 2.927,
@@ -52698,8 +52610,8 @@
           "points": 10,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P9",
-          "startPositionRank": 9,
+          "startPosition": "P5",
+          "startPositionRank": 5,
           "qualifyingLapTime": 94.559
         },
         {
@@ -52714,9 +52626,9 @@
           "dsq": false,
           "duration": 5267.579,
           "qualifyingTimes": {
-            "q1": 95.93,
-            "q2": 94.982,
-            "q3": 95.314,
+            "q1": 94.982,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.982
           },
           "gapToLeader": 7.955,
@@ -52724,8 +52636,8 @@
           "points": 8,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P10",
-          "startPositionRank": 10,
+          "startPosition": "P9",
+          "startPositionRank": 9,
           "qualifyingLapTime": 94.982
         },
         {
@@ -52740,10 +52652,10 @@
           "dsq": false,
           "duration": 5272.419,
           "qualifyingTimes": {
-            "q1": 95.743,
-            "q2": 95.253,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.253,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.253
           },
           "gapToLeader": 12.795,
           "laps": 50,
@@ -52752,7 +52664,7 @@
           "meetingKey": 1300,
           "startPosition": "P12",
           "startPositionRank": 12,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 95.253
         },
         {
           "driverNumber": 55,
@@ -52767,9 +52679,9 @@
           "duration": 5272.562,
           "qualifyingTimes": {
             "q1": 95.588,
-            "q2": 95.641,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.588
           },
           "gapToLeader": 12.938,
           "laps": 50,
@@ -52778,7 +52690,7 @@
           "meetingKey": 1300,
           "startPosition": "P14",
           "startPositionRank": 14,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 95.588
         },
         {
           "driverNumber": 63,
@@ -52792,9 +52704,9 @@
           "dsq": false,
           "duration": 5272.816,
           "qualifyingTimes": {
-            "q1": 94.664,
-            "q2": 94.617,
-            "q3": 94.224,
+            "q1": 94.224,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.224
           },
           "gapToLeader": 13.192,
@@ -52819,18 +52731,18 @@
           "duration": 5277.178,
           "qualifyingTimes": {
             "q1": 95.04,
-            "q2": 95.197,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.04
           },
           "gapToLeader": 17.554,
           "laps": 50,
           "points": 1,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P11",
-          "startPositionRank": 11,
-          "qualifyingLapTime": 0
+          "startPosition": "P10",
+          "startPositionRank": 10,
+          "qualifyingLapTime": 95.04
         },
         {
           "driverNumber": 27,
@@ -52844,10 +52756,10 @@
           "dsq": false,
           "duration": 5282.344,
           "qualifyingTimes": {
-            "q1": 95.71,
-            "q2": 95.46,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.46,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.46
           },
           "gapToLeader": 22.72,
           "laps": 50,
@@ -52856,7 +52768,7 @@
           "meetingKey": 1300,
           "startPosition": "P13",
           "startPositionRank": 13,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 95.46
         },
         {
           "driverNumber": 5,
@@ -52870,19 +52782,19 @@
           "dsq": false,
           "duration": 5288.226,
           "qualifyingTimes": {
-            "q1": 96.149,
-            "q2": 95.993,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q1": 95.993,
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.993
           },
           "gapToLeader": 28.602,
           "laps": 50,
           "points": 0,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P15",
-          "startPositionRank": 15,
-          "qualifyingLapTime": 0
+          "startPosition": "P16",
+          "startPositionRank": 16,
+          "qualifyingLapTime": 95.993
         },
         {
           "driverNumber": 87,
@@ -52897,18 +52809,18 @@
           "duration": 5288.467,
           "qualifyingTimes": {
             "q1": 108.005,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 108.005
           },
           "gapToLeader": 28.843,
           "laps": 50,
           "points": 0,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "-",
-          "startPositionRank": null,
-          "qualifyingLapTime": 0
+          "startPosition": "P22",
+          "startPositionRank": 22,
+          "qualifyingLapTime": 108.005
         },
         {
           "driverNumber": 30,
@@ -52922,9 +52834,9 @@
           "dsq": false,
           "duration": 5296.212,
           "qualifyingTimes": {
-            "q1": 95.489,
-            "q2": 95.048,
-            "q3": 95.09,
+            "q1": 95.048,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 95.048
           },
           "gapToLeader": 36.588,
@@ -52932,8 +52844,8 @@
           "points": 0,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P8",
-          "startPositionRank": 8,
+          "startPosition": "P11",
+          "startPositionRank": 11,
           "qualifyingLapTime": 95.048
         },
         {
@@ -52948,9 +52860,9 @@
           "dsq": false,
           "duration": 5306.112,
           "qualifyingTimes": {
-            "q1": 95.413,
-            "q2": 95.064,
-            "q3": 94.592,
+            "q1": 94.592,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.592
           },
           "gapToLeader": 46.488,
@@ -52958,8 +52870,8 @@
           "points": 0,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P5",
-          "startPositionRank": 5,
+          "startPosition": "P6",
+          "startPositionRank": 6,
           "qualifyingLapTime": 94.592
         },
         {
@@ -52975,9 +52887,9 @@
           "duration": 5307.438,
           "qualifyingTimes": {
             "q1": 96.22,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 96.22
           },
           "gapToLeader": 47.814,
           "laps": 50,
@@ -52986,7 +52898,7 @@
           "meetingKey": 1300,
           "startPosition": "P17",
           "startPositionRank": 17,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 96.22
         },
         {
           "driverNumber": 18,
@@ -53001,9 +52913,9 @@
           "duration": 5327.977,
           "qualifyingTimes": {
             "q1": 97.55,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.55
           },
           "gapToLeader": 68.353,
           "laps": 50,
@@ -53012,7 +52924,7 @@
           "meetingKey": 1300,
           "startPosition": "P20",
           "startPositionRank": 20,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 97.55
         },
         {
           "driverNumber": 77,
@@ -53027,9 +52939,9 @@
           "duration": 5331.297,
           "qualifyingTimes": {
             "q1": 97.601,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.601
           },
           "gapToLeader": 71.673,
           "laps": 50,
@@ -53038,7 +52950,7 @@
           "meetingKey": 1300,
           "startPosition": "P21",
           "startPositionRank": 21,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 97.601
         },
         {
           "driverNumber": 14,
@@ -53053,9 +52965,9 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 97.4,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.4
           },
           "gapToLeader": null,
           "laps": 49,
@@ -53064,7 +52976,7 @@
           "meetingKey": 1300,
           "startPosition": "P19",
           "startPositionRank": 19,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 97.4
         },
         {
           "driverNumber": 41,
@@ -53078,9 +52990,9 @@
           "dsq": false,
           "duration": null,
           "qualifyingTimes": {
-            "q1": 95.456,
-            "q2": 94.963,
-            "q3": 94.668,
+            "q1": 94.668,
+            "q2": null,
+            "q3": null,
             "bestQualifyingTime": 94.668
           },
           "gapToLeader": null,
@@ -53088,8 +53000,8 @@
           "points": 0,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P6",
-          "startPositionRank": 6,
+          "startPosition": "P7",
+          "startPositionRank": 7,
           "qualifyingLapTime": 94.668
         },
         {
@@ -53105,9 +53017,9 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 97.383,
-            "q2": 0,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 97.383
           },
           "gapToLeader": null,
           "laps": 17,
@@ -53116,7 +53028,7 @@
           "meetingKey": 1300,
           "startPosition": "P18",
           "startPositionRank": 18,
-          "qualifyingLapTime": 0
+          "qualifyingLapTime": 97.383
         },
         {
           "driverNumber": 23,
@@ -53131,18 +53043,18 @@
           "duration": null,
           "qualifyingTimes": {
             "q1": 95.856,
-            "q2": 96.125,
-            "q3": 0,
-            "bestQualifyingTime": 0
+            "q2": null,
+            "q3": null,
+            "bestQualifyingTime": 95.856
           },
           "gapToLeader": null,
           "laps": 0,
           "points": 0,
           "sessionKey": 11420,
           "meetingKey": 1300,
-          "startPosition": "P16",
-          "startPositionRank": 16,
-          "qualifyingLapTime": 0
+          "startPosition": "P15",
+          "startPositionRank": 15,
+          "qualifyingLapTime": 95.856
         }
       ],
       "fastestLap": {
@@ -55634,8 +55546,8 @@
       "drivers": [
         {
           "driverNumber": 3,
-          "driverName": "Max VERSTAPPEN",
-          "teamName": "Red Bull Racing",
+          "driverName": null,
+          "teamName": null,
           "position": "P1",
           "positionRank": 1,
           "classifiedPosition": 1,
@@ -55652,8 +55564,8 @@
         },
         {
           "driverNumber": 16,
-          "driverName": "Charles LECLERC",
-          "teamName": "Ferrari",
+          "driverName": null,
+          "teamName": null,
           "position": "P2",
           "positionRank": 2,
           "classifiedPosition": 2,
@@ -55670,8 +55582,8 @@
         },
         {
           "driverNumber": 44,
-          "driverName": "Lewis HAMILTON",
-          "teamName": "Ferrari",
+          "driverName": null,
+          "teamName": null,
           "position": "P3",
           "positionRank": 3,
           "classifiedPosition": 3,
@@ -55688,8 +55600,8 @@
         },
         {
           "driverNumber": 81,
-          "driverName": "Oscar PIASTRI",
-          "teamName": "McLaren",
+          "driverName": null,
+          "teamName": null,
           "position": "P4",
           "positionRank": 4,
           "classifiedPosition": 4,
@@ -55706,8 +55618,8 @@
         },
         {
           "driverNumber": 36,
-          "driverName": "Ayumu IWASA",
-          "teamName": "Red Bull Racing",
+          "driverName": null,
+          "teamName": null,
           "position": "P5",
           "positionRank": 5,
           "classifiedPosition": 5,
@@ -55724,8 +55636,8 @@
         },
         {
           "driverNumber": 12,
-          "driverName": "Kimi ANTONELLI",
-          "teamName": "Mercedes",
+          "driverName": null,
+          "teamName": null,
           "position": "P6",
           "positionRank": 6,
           "classifiedPosition": 6,
@@ -55742,8 +55654,8 @@
         },
         {
           "driverNumber": 72,
-          "driverName": "Frederik VESTI",
-          "teamName": "Mercedes",
+          "driverName": null,
+          "teamName": null,
           "position": "P7",
           "positionRank": 7,
           "classifiedPosition": 7,
@@ -55760,8 +55672,8 @@
         },
         {
           "driverNumber": 1,
-          "driverName": "Lando NORRIS",
-          "teamName": "McLaren",
+          "driverName": null,
+          "teamName": null,
           "position": "P8",
           "positionRank": 8,
           "classifiedPosition": 8,
@@ -55778,8 +55690,8 @@
         },
         {
           "driverNumber": 87,
-          "driverName": "Oliver BEARMAN",
-          "teamName": "Haas F1 Team",
+          "driverName": null,
+          "teamName": null,
           "position": "P9",
           "positionRank": 9,
           "classifiedPosition": 9,
@@ -55796,8 +55708,8 @@
         },
         {
           "driverNumber": 10,
-          "driverName": "Pierre GASLY",
-          "teamName": "Alpine",
+          "driverName": null,
+          "teamName": null,
           "position": "P10",
           "positionRank": 10,
           "classifiedPosition": 10,
@@ -55814,8 +55726,8 @@
         },
         {
           "driverNumber": 55,
-          "driverName": "Carlos SAINZ",
-          "teamName": "Williams",
+          "driverName": null,
+          "teamName": null,
           "position": "P11",
           "positionRank": 11,
           "classifiedPosition": 11,
@@ -55832,8 +55744,8 @@
         },
         {
           "driverNumber": 41,
-          "driverName": "Arvid LINDBLAD",
-          "teamName": "Racing Bulls",
+          "driverName": null,
+          "teamName": null,
           "position": "P12",
           "positionRank": 12,
           "classifiedPosition": 12,
@@ -55850,8 +55762,8 @@
         },
         {
           "driverNumber": 5,
-          "driverName": "Gabriel BORTOLETO",
-          "teamName": "Audi",
+          "driverName": null,
+          "teamName": null,
           "position": "P13",
           "positionRank": 13,
           "classifiedPosition": 13,
@@ -55868,8 +55780,8 @@
         },
         {
           "driverNumber": 27,
-          "driverName": "Nico HULKENBERG",
-          "teamName": "Audi",
+          "driverName": null,
+          "teamName": null,
           "position": "P14",
           "positionRank": 14,
           "classifiedPosition": 14,
@@ -55886,8 +55798,8 @@
         },
         {
           "driverNumber": 43,
-          "driverName": "Franco COLAPINTO",
-          "teamName": "Alpine",
+          "driverName": null,
+          "teamName": null,
           "position": "P15",
           "positionRank": 15,
           "classifiedPosition": 15,
@@ -55904,8 +55816,8 @@
         },
         {
           "driverNumber": 30,
-          "driverName": "Liam LAWSON",
-          "teamName": "Racing Bulls",
+          "driverName": null,
+          "teamName": null,
           "position": "P16",
           "positionRank": 16,
           "classifiedPosition": 16,
@@ -55922,8 +55834,8 @@
         },
         {
           "driverNumber": 23,
-          "driverName": "Alexander ALBON",
-          "teamName": "Williams",
+          "driverName": null,
+          "teamName": null,
           "position": "P17",
           "positionRank": 17,
           "classifiedPosition": 17,
@@ -55940,8 +55852,8 @@
         },
         {
           "driverNumber": 51,
-          "driverName": "Rafael CAMARA",
-          "teamName": "Haas F1 Team",
+          "driverName": null,
+          "teamName": null,
           "position": "P18",
           "positionRank": 18,
           "classifiedPosition": 18,
@@ -55958,8 +55870,8 @@
         },
         {
           "driverNumber": 11,
-          "driverName": "Sergio PEREZ",
-          "teamName": "Cadillac",
+          "driverName": null,
+          "teamName": null,
           "position": "P19",
           "positionRank": 19,
           "classifiedPosition": 19,
@@ -55976,8 +55888,8 @@
         },
         {
           "driverNumber": 35,
-          "driverName": "Stoffel VANDOORNE",
-          "teamName": "Aston Martin",
+          "driverName": null,
+          "teamName": null,
           "position": "P20",
           "positionRank": 20,
           "classifiedPosition": 20,
@@ -55994,8 +55906,8 @@
         },
         {
           "driverNumber": 34,
-          "driverName": "Jak CRAWFORD",
-          "teamName": "Aston Martin",
+          "driverName": null,
+          "teamName": null,
           "position": "P21",
           "positionRank": 21,
           "classifiedPosition": 21,
@@ -56012,8 +55924,8 @@
         },
         {
           "driverNumber": 77,
-          "driverName": "Valtteri BOTTAS",
-          "teamName": "Cadillac",
+          "driverName": null,
+          "teamName": null,
           "position": "P22",
           "positionRank": 22,
           "classifiedPosition": 22,
