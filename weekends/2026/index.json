@@ -2,9 +2,9 @@
   "header": "2026 race weekends",
   "schemaVersion": 1,
   "season": 2026,
-  "generatedAtUtc": "2026-12-06T14:44:26.410Z",
+  "generatedAtUtc": "2026-12-06T19:05:30.065Z",
   "count": 23,
-  "nextRound": 23,
+  "nextRound": null,
   "latestCompletedRound": 22,
   "weekends": [
     {
@@ -1777,7 +1777,7 @@
       "weekendEndUtc": "2026-12-06T15:00:00.000Z",
       "file": "23-abu-dhabi.json",
       "url": "https://mredman48.github.io/F1-standings/weekends/2026/23-abu-dhabi.json",
-      "updatedAtUtc": "2026-12-06T14:44:26.388Z",
+      "updatedAtUtc": "2026-12-06T19:05:30.035Z",
       "shortTitle": "Abu Dhabi GP",
       "circuit": "Yas Marina Circuit",
       "location": {
@@ -2233,21 +2233,21 @@
       "driverNumber": 51,
       "driverName": "Rafael CAMARA",
       "teamName": "Haas F1 Team",
-      "position": "P16",
+      "position": "P15",
       "eventType": "race",
-      "meetingName": "Las Vegas Grand Prix",
-      "raceName": "Las Vegas Grand Prix",
+      "meetingName": "Abu Dhabi Grand Prix",
+      "raceName": "Abu Dhabi Grand Prix",
       "sessionName": "Race",
-      "round": 21,
-      "date": "2026-11-22",
-      "dateStartUtc": "2026-11-22T04:00:00+00:00",
-      "circuit": "Las Vegas",
+      "round": null,
+      "date": "2026-12-06",
+      "dateStartUtc": "2026-12-06T13:00:00+00:00",
+      "circuit": "Yas Marina Circuit",
       "location": {
-        "locality": "Las Vegas",
-        "country": "United States"
+        "locality": "Yas Marina",
+        "country": "United Arab Emirates"
       },
-      "sessionKey": 11420,
-      "meetingKey": 1300
+      "sessionKey": 11436,
+      "meetingKey": 1302
     },
     "55": {
       "driverNumber": 55,
