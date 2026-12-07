@@ -1,7 +1,7 @@
 {
   "header": "2026 Abu Dhabi GP weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T10:20:21.038Z",
+  "generatedAtUtc": "2026-12-07T16:55:00.634Z",
   "season": 2026,
   "round": 23,
   "meetingKey": 1302,
@@ -4911,7 +4911,11 @@
       ]
     }
   ],
-  "raceRecap": null,
+  "raceRecap": {
+    "result": {
+      "driverOfDay": "Verstappen"
+    }
+  },
   "meta": {
     "fia": {
       "eventName": "Abu Dhabi Grand Prix",
