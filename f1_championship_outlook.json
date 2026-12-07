@@ -2,7 +2,7 @@
   "header": "F1 championship outlook",
   "season": 2026,
   "previousSeason": 2025,
-  "lastUpdated": "2026-12-05T16:52:59.148Z",
+  "lastUpdated": "2026-12-07T16:49:20.255Z",
   "mode": "race-weekend",
   "sources": {
     "driverStandings": "public-repo/f1_driver_standings.json",
@@ -11,22 +11,22 @@
     "previousYearWinners": "https://api.jolpi.ca/ergast/f1/2025/results/1.json"
   },
   "latest": {
-    "id": "round-22-qatargrandprix-2026-11-29",
+    "id": "round-23-abudhabigrandprix-2026-12-06",
     "sourceRace": {
-      "raceName": "Qatar Grand Prix",
-      "meetingName": "Qatar Grand Prix",
-      "round": 22,
-      "date": "2026-11-29",
-      "dateStartUtc": "2026-11-29T16:00:00+00:00",
-      "meetingKey": 1301,
+      "raceName": "Abu Dhabi Grand Prix",
+      "meetingName": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "date": "2026-12-06",
+      "dateStartUtc": "2026-12-06T13:00:00+00:00",
+      "meetingKey": 1302,
       "previousYearWinner": null,
       "sessionsIncluded": [
         {
           "eventType": "race",
           "sessionName": "Race",
-          "sessionKey": 11428,
-          "date": "2026-11-29",
-          "dateStartUtc": "2026-11-29T16:00:00+00:00",
+          "sessionKey": 11436,
+          "date": "2026-12-06",
+          "dateStartUtc": "2026-12-06T13:00:00+00:00",
           "isRace": true,
           "isSprint": false
         }
@@ -35,50 +35,47 @@
     "previousYearWinner": null,
     "preWeekendNotes": {
       "winStreak": null,
-      "podiumStreak": {
-        "driverName": "VERSTAPPEN",
-        "count": 9
-      },
+      "podiumStreak": null,
       "leaderRecentForm": {
         "driverName": "ANTONELLI",
         "positions": [
-          3,
           5,
-          4
+          4,
+          1
         ],
-        "label": "P3 P5 P4 in last 3 races"
+        "label": "P5 P4 P1 in last 3 races"
       },
       "defenderNote": null
     },
     "drivers": {
       "leader": "ANTONELLI",
       "second": "VERSTAPPEN",
-      "gap": 111,
-      "standingsText": "ANTONELLI leads by 111 pts over VERSTAPPEN",
-      "raceImpact": "ANTONELLI extended lead by 13 pts over VERSTAPPEN",
-      "scenarioText": "ANTONELLI extended lead by 13 pts over VERSTAPPEN",
+      "gap": 101,
+      "standingsText": "ANTONELLI leads by 101 pts over VERSTAPPEN",
+      "raceImpact": "VERSTAPPEN cut ANTONELLI's lead by 10 pts",
+      "scenarioText": "VERSTAPPEN cut ANTONELLI's lead by 10 pts",
       "p1Changed": false,
-      "leaderWeekendPoints": 25,
-      "secondWeekendPoints": 12,
-      "weekendDelta": 13,
-      "leaderRacePoints": 25,
-      "secondRacePoints": 12,
-      "raceDelta": 13
+      "leaderWeekendPoints": 15,
+      "secondWeekendPoints": 25,
+      "weekendDelta": -10,
+      "leaderRacePoints": 15,
+      "secondRacePoints": 25,
+      "raceDelta": -10
     },
     "constructors": {
       "leader": "Mercedes",
       "second": "Ferrari",
-      "gap": 178,
-      "standingsText": "Mercedes leads by 178 pts over Ferrari",
-      "raceImpact": "Mercedes extended its constructors' lead by 29 pts over Ferrari",
-      "scenarioText": "Mercedes extended its constructors' lead by 29 pts over Ferrari",
+      "gap": 191,
+      "standingsText": "Mercedes leads by 191 pts over Ferrari",
+      "raceImpact": "Mercedes extended its constructors' lead by 13 pts over Ferrari",
+      "scenarioText": "Mercedes extended its constructors' lead by 13 pts over Ferrari",
       "p1Changed": false,
-      "leaderWeekendPoints": 43,
+      "leaderWeekendPoints": 27,
       "secondWeekendPoints": 14,
-      "weekendDelta": 29,
-      "leaderRacePoints": 43,
+      "weekendDelta": 13,
+      "leaderRacePoints": 27,
       "secondRacePoints": 14,
-      "raceDelta": 29
+      "raceDelta": 13
     }
   },
   "races": [
@@ -1742,6 +1739,74 @@
         "leaderRacePoints": 43,
         "secondRacePoints": 14,
         "raceDelta": 29
+      }
+    },
+    {
+      "id": "round-23-abudhabigrandprix-2026-12-06",
+      "sourceRace": {
+        "raceName": "Abu Dhabi Grand Prix",
+        "meetingName": "Abu Dhabi Grand Prix",
+        "round": 23,
+        "date": "2026-12-06",
+        "dateStartUtc": "2026-12-06T13:00:00+00:00",
+        "meetingKey": 1302,
+        "previousYearWinner": null,
+        "sessionsIncluded": [
+          {
+            "eventType": "race",
+            "sessionName": "Race",
+            "sessionKey": 11436,
+            "date": "2026-12-06",
+            "dateStartUtc": "2026-12-06T13:00:00+00:00",
+            "isRace": true,
+            "isSprint": false
+          }
+        ]
+      },
+      "previousYearWinner": null,
+      "preWeekendNotes": {
+        "winStreak": null,
+        "podiumStreak": null,
+        "leaderRecentForm": {
+          "driverName": "ANTONELLI",
+          "positions": [
+            5,
+            4,
+            1
+          ],
+          "label": "P5 P4 P1 in last 3 races"
+        },
+        "defenderNote": null
+      },
+      "drivers": {
+        "leader": "ANTONELLI",
+        "second": "VERSTAPPEN",
+        "gap": 101,
+        "standingsText": "ANTONELLI leads by 101 pts over VERSTAPPEN",
+        "raceImpact": "VERSTAPPEN cut ANTONELLI's lead by 10 pts",
+        "scenarioText": "VERSTAPPEN cut ANTONELLI's lead by 10 pts",
+        "p1Changed": false,
+        "leaderWeekendPoints": 15,
+        "secondWeekendPoints": 25,
+        "weekendDelta": -10,
+        "leaderRacePoints": 15,
+        "secondRacePoints": 25,
+        "raceDelta": -10
+      },
+      "constructors": {
+        "leader": "Mercedes",
+        "second": "Ferrari",
+        "gap": 191,
+        "standingsText": "Mercedes leads by 191 pts over Ferrari",
+        "raceImpact": "Mercedes extended its constructors' lead by 13 pts over Ferrari",
+        "scenarioText": "Mercedes extended its constructors' lead by 13 pts over Ferrari",
+        "p1Changed": false,
+        "leaderWeekendPoints": 27,
+        "secondWeekendPoints": 14,
+        "weekendDelta": 13,
+        "leaderRacePoints": 27,
+        "secondRacePoints": 14,
+        "raceDelta": 13
       }
     }
   ]
