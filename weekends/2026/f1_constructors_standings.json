@@ -1,6 +1,6 @@
 {
   "header": "Constructors standings",
-  "generatedAtUtc": "2026-11-29T19:11:31.046Z",
+  "generatedAtUtc": "2026-12-07T16:59:13.344Z",
   "meta": {
     "seasonUsed": "2026",
     "source": "weekends/2026 (sessionResults) + f1_driver_standings.json",
@@ -9,27 +9,27 @@
   },
   "lastRace": {
     "season": "2026",
-    "round": "22",
-    "raceName": "Qatar Grand Prix",
-    "date": "2026-11-29",
+    "round": "-",
+    "raceName": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
     "circuit": {
-      "name": "Lusail",
-      "locality": "Lusail",
-      "country": "Qatar"
+      "name": "Yas Marina Circuit",
+      "locality": "Yas Marina",
+      "country": "United Arab Emirates"
     },
     "winner": {
-      "firstName": "Kimi",
-      "lastName": "ANTONELLI",
-      "fullName": "Kimi ANTONELLI",
-      "code": "ANT",
-      "team": "Mercedes"
+      "firstName": "Max",
+      "lastName": "VERSTAPPEN",
+      "fullName": "Max VERSTAPPEN",
+      "code": "VER",
+      "team": "Red Bull"
     }
   },
   "constructors": [
     {
       "team": "Mercedes",
       "position": "P1",
-      "points": 709,
+      "points": 736,
       "wins": 13,
       "driverCount": 2,
       "placeholder": false
@@ -37,7 +37,7 @@
     {
       "team": "Ferrari",
       "position": "P2",
-      "points": 531,
+      "points": 545,
       "wins": 2,
       "driverCount": 2,
       "placeholder": false
@@ -45,15 +45,15 @@
     {
       "team": "Red Bull",
       "position": "P3",
-      "points": 456,
-      "wins": 4,
+      "points": 485,
+      "wins": 5,
       "driverCount": 2,
       "placeholder": false
     },
     {
       "team": "McLaren",
       "position": "P4",
-      "points": 456,
+      "points": 484,
       "wins": 3,
       "driverCount": 2,
       "placeholder": false
@@ -69,7 +69,7 @@
     {
       "team": "Alpine",
       "position": "P6",
-      "points": 87,
+      "points": 89,
       "wins": 0,
       "driverCount": 2,
       "placeholder": false
@@ -77,7 +77,7 @@
     {
       "team": "Haas",
       "position": "P7",
-      "points": 31,
+      "points": 32,
       "wins": 0,
       "driverCount": 4,
       "placeholder": false

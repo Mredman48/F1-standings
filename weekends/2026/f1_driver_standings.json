@@ -1,6 +1,6 @@
 {
   "header": "2026 Driver Standings",
-  "generatedAtUtc": "2026-11-29T19:11:31.046Z",
+  "generatedAtUtc": "2026-12-07T16:59:13.344Z",
   "season": 2026,
   "source": {
     "primary": "weekends/2026 (sessionResults)",
@@ -9,27 +9,27 @@
   },
   "lastRace": {
     "season": "2026",
-    "round": "22",
-    "raceName": "Qatar Grand Prix",
-    "date": "2026-11-29",
+    "round": "-",
+    "raceName": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
     "circuit": {
-      "name": "Lusail",
-      "locality": "Lusail",
-      "country": "Qatar"
+      "name": "Yas Marina Circuit",
+      "locality": "Yas Marina",
+      "country": "United Arab Emirates"
     },
     "winner": {
-      "firstName": "Kimi",
-      "lastName": "ANTONELLI",
-      "fullName": "Kimi ANTONELLI",
-      "code": "ANT",
-      "team": "Mercedes"
+      "firstName": "Max",
+      "lastName": "VERSTAPPEN",
+      "fullName": "Max VERSTAPPEN",
+      "code": "VER",
+      "team": "Red Bull"
     }
   },
   "drivers": [
     {
       "position": "P1",
       "positionNumber": 1,
-      "points": 427,
+      "points": 442,
       "wins": 10,
       "driver": {
         "code": "ANT",
@@ -50,8 +50,8 @@
     {
       "position": "P2",
       "positionNumber": 2,
-      "points": 316,
-      "wins": 4,
+      "points": 341,
+      "wins": 5,
       "driver": {
         "code": "VER",
         "firstName": "Max",
@@ -71,7 +71,7 @@
     {
       "position": "P3",
       "positionNumber": 3,
-      "points": 282,
+      "points": 294,
       "wins": 3,
       "driver": {
         "code": "RUS",
@@ -92,28 +92,7 @@
     {
       "position": "P4",
       "positionNumber": 4,
-      "points": 275,
-      "wins": 1,
-      "driver": {
-        "code": "HAM",
-        "firstName": "Lewis",
-        "lastName": "HAMILTON",
-        "fullName": "Lewis HAMILTON",
-        "nationality": "GBR",
-        "driverNumber": 44,
-        "headshotUrl": "https://mredman48.github.io/F1-standings/headshots/lewis-hamilton.png",
-        "openf1HeadshotUrl": null
-      },
-      "constructor": {
-        "name": "Ferrari",
-        "fullName": "Ferrari",
-        "nationality": null
-      }
-    },
-    {
-      "position": "P5",
-      "positionNumber": 5,
-      "points": 274,
+      "points": 284,
       "wins": 3,
       "driver": {
         "code": "NOR",
@@ -132,9 +111,30 @@
       }
     },
     {
+      "position": "P5",
+      "positionNumber": 5,
+      "points": 283,
+      "wins": 1,
+      "driver": {
+        "code": "HAM",
+        "firstName": "Lewis",
+        "lastName": "HAMILTON",
+        "fullName": "Lewis HAMILTON",
+        "nationality": "GBR",
+        "driverNumber": 44,
+        "headshotUrl": "https://mredman48.github.io/F1-standings/headshots/lewis-hamilton.png",
+        "openf1HeadshotUrl": null
+      },
+      "constructor": {
+        "name": "Ferrari",
+        "fullName": "Ferrari",
+        "nationality": null
+      }
+    },
+    {
       "position": "P6",
       "positionNumber": 6,
-      "points": 256,
+      "points": 262,
       "wins": 1,
       "driver": {
         "code": "LEC",
@@ -155,7 +155,7 @@
     {
       "position": "P7",
       "positionNumber": 7,
-      "points": 182,
+      "points": 200,
       "wins": 0,
       "driver": {
         "code": "PIA",
@@ -176,7 +176,7 @@
     {
       "position": "P8",
       "positionNumber": 8,
-      "points": 126,
+      "points": 130,
       "wins": 0,
       "driver": {
         "code": "HAD",
@@ -218,7 +218,7 @@
     {
       "position": "P10",
       "positionNumber": 10,
-      "points": 52,
+      "points": 54,
       "wins": 0,
       "driver": {
         "code": "GAS",
@@ -281,7 +281,7 @@
     {
       "position": "P13",
       "positionNumber": 13,
-      "points": 23,
+      "points": 24,
       "wins": 0,
       "driver": {
         "code": "BEA",
