@@ -1,7 +1,7 @@
 {
   "header": "2027 Italian Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.438Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.946Z",
   "season": 2027,
   "round": 14,
   "meetingKey": 1323,
@@ -41,28 +41,28 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 313
+      "startsInDays": 247
     },
     "weekend": {
-      "startUtc": "2027-09-03T10:00:00.000Z",
+      "startUtc": "2027-09-03T10:30:00.000Z",
       "endUtc": "2027-09-05T15:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-09-03T10:00:00.000Z",
-        "endUtc": "2027-09-03T11:00:00.000Z",
+        "startUtc": "2027-09-03T10:30:00.000Z",
+        "endUtc": "2027-09-03T11:30:00.000Z",
         "startLocalDateShort": "Fri, Sep 03",
-        "startLocalTimeShort": "04:00",
-        "startLocalDateTimeShort": "Fri, Sep 03 04:00"
+        "startLocalTimeShort": "04:30",
+        "startLocalDateTimeShort": "Fri, Sep 03 04:30"
       },
       {
         "type": "Sprint Quali",
-        "startUtc": "2027-09-03T13:00:00.000Z",
-        "endUtc": "2027-09-03T14:00:00.000Z",
+        "startUtc": "2027-09-03T14:30:00.000Z",
+        "endUtc": "2027-09-03T15:14:00.000Z",
         "startLocalDateShort": "Fri, Sep 03",
-        "startLocalTimeShort": "07:00",
-        "startLocalDateTimeShort": "Fri, Sep 03 07:00"
+        "startLocalTimeShort": "08:30",
+        "startLocalDateTimeShort": "Fri, Sep 03 08:30"
       },
       {
         "type": "Sprint",
@@ -74,11 +74,11 @@
       },
       {
         "type": "Quali",
-        "startUtc": "2027-09-04T13:00:00.000Z",
-        "endUtc": "2027-09-04T14:00:00.000Z",
+        "startUtc": "2027-09-04T14:00:00.000Z",
+        "endUtc": "2027-09-04T15:00:00.000Z",
         "startLocalDateShort": "Sat, Sep 04",
-        "startLocalTimeShort": "07:00",
-        "startLocalDateTimeShort": "Sat, Sep 04 07:00"
+        "startLocalTimeShort": "08:00",
+        "startLocalDateTimeShort": "Sat, Sep 04 08:00"
       },
       {
         "type": "Race",

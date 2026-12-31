@@ -1,7 +1,7 @@
 {
   "header": "2027 United States Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.440Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.950Z",
   "season": 2027,
   "round": 19,
   "meetingKey": 1328,
@@ -41,20 +41,20 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 362
+      "startsInDays": 296
     },
     "weekend": {
-      "startUtc": "2027-10-22T18:00:00.000Z",
-      "endUtc": "2027-10-24T23:00:00.000Z"
+      "startUtc": "2027-10-22T17:30:00.000Z",
+      "endUtc": "2027-10-24T22:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-10-22T18:00:00.000Z",
-        "endUtc": "2027-10-22T19:00:00.000Z",
+        "startUtc": "2027-10-22T17:30:00.000Z",
+        "endUtc": "2027-10-22T18:30:00.000Z",
         "startLocalDateShort": "Fri, Oct 22",
-        "startLocalTimeShort": "12:00",
-        "startLocalDateTimeShort": "Fri, Oct 22 12:00"
+        "startLocalTimeShort": "11:30",
+        "startLocalDateTimeShort": "Fri, Oct 22 11:30"
       },
       {
         "type": "FP2",
@@ -66,11 +66,11 @@
       },
       {
         "type": "FP3",
-        "startUtc": "2027-10-23T18:00:00.000Z",
-        "endUtc": "2027-10-23T19:00:00.000Z",
+        "startUtc": "2027-10-23T17:30:00.000Z",
+        "endUtc": "2027-10-23T18:30:00.000Z",
         "startLocalDateShort": "Sat, Oct 23",
-        "startLocalTimeShort": "12:00",
-        "startLocalDateTimeShort": "Sat, Oct 23 12:00"
+        "startLocalTimeShort": "11:30",
+        "startLocalDateTimeShort": "Sat, Oct 23 11:30"
       },
       {
         "type": "Quali",
@@ -82,11 +82,11 @@
       },
       {
         "type": "Race",
-        "startUtc": "2027-10-24T21:00:00.000Z",
-        "endUtc": "2027-10-24T23:00:00.000Z",
+        "startUtc": "2027-10-24T20:00:00.000Z",
+        "endUtc": "2027-10-24T22:00:00.000Z",
         "startLocalDateShort": "Sun, Oct 24",
-        "startLocalTimeShort": "15:00",
-        "startLocalDateTimeShort": "Sun, Oct 24 15:00"
+        "startLocalTimeShort": "14:00",
+        "startLocalDateTimeShort": "Sun, Oct 24 14:00"
       }
     ],
     "shortTitle": "United States GP",

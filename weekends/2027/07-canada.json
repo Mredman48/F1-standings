@@ -1,7 +1,7 @@
 {
   "header": "2027 Canadian Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.436Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.941Z",
   "season": 2027,
   "round": 7,
   "meetingKey": 1316,
@@ -41,36 +41,36 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 208
+      "startsInDays": 142
     },
     "weekend": {
-      "startUtc": "2027-05-21T17:00:00.000Z",
-      "endUtc": "2027-05-23T22:00:00.000Z"
+      "startUtc": "2027-05-21T16:30:00.000Z",
+      "endUtc": "2027-05-23T21:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-05-21T17:00:00.000Z",
-        "endUtc": "2027-05-21T18:00:00.000Z",
+        "startUtc": "2027-05-21T16:30:00.000Z",
+        "endUtc": "2027-05-21T17:30:00.000Z",
         "startLocalDateShort": "Fri, May 21",
-        "startLocalTimeShort": "11:00",
-        "startLocalDateTimeShort": "Fri, May 21 11:00"
+        "startLocalTimeShort": "10:30",
+        "startLocalDateTimeShort": "Fri, May 21 10:30"
       },
       {
         "type": "Sprint Quali",
-        "startUtc": "2027-05-21T20:00:00.000Z",
-        "endUtc": "2027-05-21T21:00:00.000Z",
+        "startUtc": "2027-05-21T20:30:00.000Z",
+        "endUtc": "2027-05-21T21:14:00.000Z",
         "startLocalDateShort": "Fri, May 21",
-        "startLocalTimeShort": "14:00",
-        "startLocalDateTimeShort": "Fri, May 21 14:00"
+        "startLocalTimeShort": "14:30",
+        "startLocalDateTimeShort": "Fri, May 21 14:30"
       },
       {
         "type": "Sprint",
-        "startUtc": "2027-05-22T17:00:00.000Z",
-        "endUtc": "2027-05-22T18:00:00.000Z",
+        "startUtc": "2027-05-22T16:00:00.000Z",
+        "endUtc": "2027-05-22T17:00:00.000Z",
         "startLocalDateShort": "Sat, May 22",
-        "startLocalTimeShort": "11:00",
-        "startLocalDateTimeShort": "Sat, May 22 11:00"
+        "startLocalTimeShort": "10:00",
+        "startLocalDateTimeShort": "Sat, May 22 10:00"
       },
       {
         "type": "Quali",
@@ -82,11 +82,11 @@
       },
       {
         "type": "Race",
-        "startUtc": "2027-05-23T20:00:00.000Z",
-        "endUtc": "2027-05-23T22:00:00.000Z",
+        "startUtc": "2027-05-23T19:00:00.000Z",
+        "endUtc": "2027-05-23T21:00:00.000Z",
         "startLocalDateShort": "Sun, May 23",
-        "startLocalTimeShort": "14:00",
-        "startLocalDateTimeShort": "Sun, May 23 14:00"
+        "startLocalTimeShort": "13:00",
+        "startLocalDateTimeShort": "Sun, May 23 13:00"
       }
     ],
     "shortTitle": "Canadian GP",

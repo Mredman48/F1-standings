@@ -1,7 +1,7 @@
 {
   "header": "2027 Singapore Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.440Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.950Z",
   "season": 2027,
   "round": 18,
   "meetingKey": 1327,
@@ -41,52 +41,52 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 348
+      "startsInDays": 282
     },
     "weekend": {
-      "startUtc": "2027-10-08T03:00:00.000Z",
-      "endUtc": "2027-10-10T08:00:00.000Z"
+      "startUtc": "2027-10-08T09:30:00.000Z",
+      "endUtc": "2027-10-10T14:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-10-08T03:00:00.000Z",
-        "endUtc": "2027-10-08T04:00:00.000Z",
-        "startLocalDateShort": "Thu, Oct 07",
-        "startLocalTimeShort": "21:00",
-        "startLocalDateTimeShort": "Thu, Oct 07 21:00"
+        "startUtc": "2027-10-08T09:30:00.000Z",
+        "endUtc": "2027-10-08T10:30:00.000Z",
+        "startLocalDateShort": "Fri, Oct 08",
+        "startLocalTimeShort": "03:30",
+        "startLocalDateTimeShort": "Fri, Oct 08 03:30"
       },
       {
         "type": "FP2",
-        "startUtc": "2027-10-08T06:00:00.000Z",
-        "endUtc": "2027-10-08T07:00:00.000Z",
+        "startUtc": "2027-10-08T13:00:00.000Z",
+        "endUtc": "2027-10-08T14:00:00.000Z",
         "startLocalDateShort": "Fri, Oct 08",
-        "startLocalTimeShort": "00:00",
-        "startLocalDateTimeShort": "Fri, Oct 08 00:00"
+        "startLocalTimeShort": "07:00",
+        "startLocalDateTimeShort": "Fri, Oct 08 07:00"
       },
       {
         "type": "FP3",
-        "startUtc": "2027-10-09T03:00:00.000Z",
-        "endUtc": "2027-10-09T04:00:00.000Z",
-        "startLocalDateShort": "Fri, Oct 08",
-        "startLocalTimeShort": "21:00",
-        "startLocalDateTimeShort": "Fri, Oct 08 21:00"
+        "startUtc": "2027-10-09T09:30:00.000Z",
+        "endUtc": "2027-10-09T10:30:00.000Z",
+        "startLocalDateShort": "Sat, Oct 09",
+        "startLocalTimeShort": "03:30",
+        "startLocalDateTimeShort": "Sat, Oct 09 03:30"
       },
       {
         "type": "Quali",
-        "startUtc": "2027-10-09T06:00:00.000Z",
-        "endUtc": "2027-10-09T07:00:00.000Z",
+        "startUtc": "2027-10-09T13:00:00.000Z",
+        "endUtc": "2027-10-09T14:00:00.000Z",
         "startLocalDateShort": "Sat, Oct 09",
-        "startLocalTimeShort": "00:00",
-        "startLocalDateTimeShort": "Sat, Oct 09 00:00"
+        "startLocalTimeShort": "07:00",
+        "startLocalDateTimeShort": "Sat, Oct 09 07:00"
       },
       {
         "type": "Race",
-        "startUtc": "2027-10-10T06:00:00.000Z",
-        "endUtc": "2027-10-10T08:00:00.000Z",
+        "startUtc": "2027-10-10T12:00:00.000Z",
+        "endUtc": "2027-10-10T14:00:00.000Z",
         "startLocalDateShort": "Sun, Oct 10",
-        "startLocalTimeShort": "00:00",
-        "startLocalDateTimeShort": "Sun, Oct 10 00:00"
+        "startLocalTimeShort": "06:00",
+        "startLocalDateTimeShort": "Sun, Oct 10 06:00"
       }
     ],
     "shortTitle": "Singapore GP",

@@ -1,7 +1,7 @@
 {
   "header": "2027 Mexico City Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.441Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.951Z",
   "season": 2027,
   "round": 20,
   "meetingKey": 1329,
@@ -41,20 +41,20 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 369
+      "startsInDays": 303
     },
     "weekend": {
-      "startUtc": "2027-10-29T18:00:00.000Z",
-      "endUtc": "2027-10-31T23:00:00.000Z"
+      "startUtc": "2027-10-29T17:30:00.000Z",
+      "endUtc": "2027-10-31T22:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-10-29T18:00:00.000Z",
-        "endUtc": "2027-10-29T19:00:00.000Z",
+        "startUtc": "2027-10-29T17:30:00.000Z",
+        "endUtc": "2027-10-29T18:30:00.000Z",
         "startLocalDateShort": "Fri, Oct 29",
-        "startLocalTimeShort": "12:00",
-        "startLocalDateTimeShort": "Fri, Oct 29 12:00"
+        "startLocalTimeShort": "11:30",
+        "startLocalDateTimeShort": "Fri, Oct 29 11:30"
       },
       {
         "type": "FP2",
@@ -66,11 +66,11 @@
       },
       {
         "type": "FP3",
-        "startUtc": "2027-10-30T18:00:00.000Z",
-        "endUtc": "2027-10-30T19:00:00.000Z",
+        "startUtc": "2027-10-30T17:30:00.000Z",
+        "endUtc": "2027-10-30T18:30:00.000Z",
         "startLocalDateShort": "Sat, Oct 30",
-        "startLocalTimeShort": "12:00",
-        "startLocalDateTimeShort": "Sat, Oct 30 12:00"
+        "startLocalTimeShort": "11:30",
+        "startLocalDateTimeShort": "Sat, Oct 30 11:30"
       },
       {
         "type": "Quali",
@@ -82,11 +82,11 @@
       },
       {
         "type": "Race",
-        "startUtc": "2027-10-31T21:00:00.000Z",
-        "endUtc": "2027-10-31T23:00:00.000Z",
+        "startUtc": "2027-10-31T20:00:00.000Z",
+        "endUtc": "2027-10-31T22:00:00.000Z",
         "startLocalDateShort": "Sun, Oct 31",
-        "startLocalTimeShort": "15:00",
-        "startLocalDateTimeShort": "Sun, Oct 31 15:00"
+        "startLocalTimeShort": "14:00",
+        "startLocalDateTimeShort": "Sun, Oct 31 14:00"
       }
     ],
     "shortTitle": "Mexico City GP",

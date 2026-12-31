@@ -1,7 +1,7 @@
 {
   "header": "2027 Saudi Arabian Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.433Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.935Z",
   "season": 2027,
   "round": 2,
   "meetingKey": 1311,
@@ -41,52 +41,52 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 145
+      "startsInDays": 79
     },
     "weekend": {
-      "startUtc": "2027-03-19T08:00:00.000Z",
-      "endUtc": "2027-03-21T13:00:00.000Z"
+      "startUtc": "2027-03-19T13:30:00.000Z",
+      "endUtc": "2027-03-21T20:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-03-19T08:00:00.000Z",
-        "endUtc": "2027-03-19T09:00:00.000Z",
+        "startUtc": "2027-03-19T13:30:00.000Z",
+        "endUtc": "2027-03-19T14:30:00.000Z",
         "startLocalDateShort": "Fri, Mar 19",
-        "startLocalTimeShort": "02:00",
-        "startLocalDateTimeShort": "Fri, Mar 19 02:00"
+        "startLocalTimeShort": "07:30",
+        "startLocalDateTimeShort": "Fri, Mar 19 07:30"
       },
       {
         "type": "FP2",
-        "startUtc": "2027-03-19T11:00:00.000Z",
-        "endUtc": "2027-03-19T12:00:00.000Z",
+        "startUtc": "2027-03-19T17:00:00.000Z",
+        "endUtc": "2027-03-19T18:00:00.000Z",
         "startLocalDateShort": "Fri, Mar 19",
-        "startLocalTimeShort": "05:00",
-        "startLocalDateTimeShort": "Fri, Mar 19 05:00"
+        "startLocalTimeShort": "11:00",
+        "startLocalDateTimeShort": "Fri, Mar 19 11:00"
       },
       {
         "type": "FP3",
-        "startUtc": "2027-03-20T08:00:00.000Z",
-        "endUtc": "2027-03-20T09:00:00.000Z",
+        "startUtc": "2027-03-20T13:30:00.000Z",
+        "endUtc": "2027-03-20T14:30:00.000Z",
         "startLocalDateShort": "Sat, Mar 20",
-        "startLocalTimeShort": "02:00",
-        "startLocalDateTimeShort": "Sat, Mar 20 02:00"
+        "startLocalTimeShort": "07:30",
+        "startLocalDateTimeShort": "Sat, Mar 20 07:30"
       },
       {
         "type": "Quali",
-        "startUtc": "2027-03-20T11:00:00.000Z",
-        "endUtc": "2027-03-20T12:00:00.000Z",
+        "startUtc": "2027-03-20T17:00:00.000Z",
+        "endUtc": "2027-03-20T18:00:00.000Z",
         "startLocalDateShort": "Sat, Mar 20",
-        "startLocalTimeShort": "05:00",
-        "startLocalDateTimeShort": "Sat, Mar 20 05:00"
+        "startLocalTimeShort": "11:00",
+        "startLocalDateTimeShort": "Sat, Mar 20 11:00"
       },
       {
         "type": "Race",
-        "startUtc": "2027-03-21T11:00:00.000Z",
-        "endUtc": "2027-03-21T13:00:00.000Z",
+        "startUtc": "2027-03-21T18:00:00.000Z",
+        "endUtc": "2027-03-21T20:00:00.000Z",
         "startLocalDateShort": "Sun, Mar 21",
-        "startLocalTimeShort": "05:00",
-        "startLocalDateTimeShort": "Sun, Mar 21 05:00"
+        "startLocalTimeShort": "12:00",
+        "startLocalDateTimeShort": "Sun, Mar 21 12:00"
       }
     ],
     "circuit": "Jeddah Corniche Circuit",

@@ -1,7 +1,7 @@
 {
   "header": "2027 Chinese Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.435Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.940Z",
   "season": 2027,
   "round": 5,
   "meetingKey": 1314,
@@ -41,52 +41,52 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 173
+      "startsInDays": 106
     },
     "weekend": {
-      "startUtc": "2027-04-16T03:00:00.000Z",
-      "endUtc": "2027-04-18T08:00:00.000Z"
+      "startUtc": "2027-04-16T05:30:00.000Z",
+      "endUtc": "2027-04-18T09:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-04-16T03:00:00.000Z",
-        "endUtc": "2027-04-16T04:00:00.000Z",
+        "startUtc": "2027-04-16T05:30:00.000Z",
+        "endUtc": "2027-04-16T06:30:00.000Z",
         "startLocalDateShort": "Thu, Apr 15",
-        "startLocalTimeShort": "21:00",
-        "startLocalDateTimeShort": "Thu, Apr 15 21:00"
+        "startLocalTimeShort": "23:30",
+        "startLocalDateTimeShort": "Thu, Apr 15 23:30"
       },
       {
         "type": "FP2",
-        "startUtc": "2027-04-16T06:00:00.000Z",
-        "endUtc": "2027-04-16T07:00:00.000Z",
+        "startUtc": "2027-04-16T09:00:00.000Z",
+        "endUtc": "2027-04-16T10:00:00.000Z",
         "startLocalDateShort": "Fri, Apr 16",
-        "startLocalTimeShort": "00:00",
-        "startLocalDateTimeShort": "Fri, Apr 16 00:00"
+        "startLocalTimeShort": "03:00",
+        "startLocalDateTimeShort": "Fri, Apr 16 03:00"
       },
       {
         "type": "FP3",
-        "startUtc": "2027-04-17T03:00:00.000Z",
-        "endUtc": "2027-04-17T04:00:00.000Z",
+        "startUtc": "2027-04-17T04:30:00.000Z",
+        "endUtc": "2027-04-17T05:30:00.000Z",
         "startLocalDateShort": "Fri, Apr 16",
-        "startLocalTimeShort": "21:00",
-        "startLocalDateTimeShort": "Fri, Apr 16 21:00"
+        "startLocalTimeShort": "22:30",
+        "startLocalDateTimeShort": "Fri, Apr 16 22:30"
       },
       {
         "type": "Quali",
-        "startUtc": "2027-04-17T06:00:00.000Z",
-        "endUtc": "2027-04-17T07:00:00.000Z",
+        "startUtc": "2027-04-17T08:00:00.000Z",
+        "endUtc": "2027-04-17T09:00:00.000Z",
         "startLocalDateShort": "Sat, Apr 17",
-        "startLocalTimeShort": "00:00",
-        "startLocalDateTimeShort": "Sat, Apr 17 00:00"
+        "startLocalTimeShort": "02:00",
+        "startLocalDateTimeShort": "Sat, Apr 17 02:00"
       },
       {
         "type": "Race",
-        "startUtc": "2027-04-18T06:00:00.000Z",
-        "endUtc": "2027-04-18T08:00:00.000Z",
+        "startUtc": "2027-04-18T07:00:00.000Z",
+        "endUtc": "2027-04-18T09:00:00.000Z",
         "startLocalDateShort": "Sun, Apr 18",
-        "startLocalTimeShort": "00:00",
-        "startLocalDateTimeShort": "Sun, Apr 18 00:00"
+        "startLocalTimeShort": "01:00",
+        "startLocalDateTimeShort": "Sun, Apr 18 01:00"
       }
     ],
     "shortTitle": "Chinese GP",

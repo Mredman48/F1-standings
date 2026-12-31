@@ -1,7 +1,7 @@
 {
   "header": "2027 São Paulo Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.441Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.952Z",
   "season": 2027,
   "round": 21,
   "meetingKey": 1330,
@@ -41,36 +41,36 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 376
+      "startsInDays": 310
     },
     "weekend": {
-      "startUtc": "2027-11-05T15:00:00.000Z",
-      "endUtc": "2027-11-07T20:00:00.000Z"
+      "startUtc": "2027-11-05T14:30:00.000Z",
+      "endUtc": "2027-11-07T19:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-11-05T15:00:00.000Z",
-        "endUtc": "2027-11-05T16:00:00.000Z",
+        "startUtc": "2027-11-05T14:30:00.000Z",
+        "endUtc": "2027-11-05T15:30:00.000Z",
         "startLocalDateShort": "Fri, Nov 05",
-        "startLocalTimeShort": "09:00",
-        "startLocalDateTimeShort": "Fri, Nov 05 09:00"
+        "startLocalTimeShort": "08:30",
+        "startLocalDateTimeShort": "Fri, Nov 05 08:30"
       },
       {
         "type": "Sprint Quali",
-        "startUtc": "2027-11-05T18:00:00.000Z",
-        "endUtc": "2027-11-05T19:00:00.000Z",
+        "startUtc": "2027-11-05T18:30:00.000Z",
+        "endUtc": "2027-11-05T19:14:00.000Z",
         "startLocalDateShort": "Fri, Nov 05",
-        "startLocalTimeShort": "12:00",
-        "startLocalDateTimeShort": "Fri, Nov 05 12:00"
+        "startLocalTimeShort": "12:30",
+        "startLocalDateTimeShort": "Fri, Nov 05 12:30"
       },
       {
         "type": "Sprint",
-        "startUtc": "2027-11-06T15:00:00.000Z",
-        "endUtc": "2027-11-06T16:00:00.000Z",
+        "startUtc": "2027-11-06T14:00:00.000Z",
+        "endUtc": "2027-11-06T15:00:00.000Z",
         "startLocalDateShort": "Sat, Nov 06",
-        "startLocalTimeShort": "09:00",
-        "startLocalDateTimeShort": "Sat, Nov 06 09:00"
+        "startLocalTimeShort": "08:00",
+        "startLocalDateTimeShort": "Sat, Nov 06 08:00"
       },
       {
         "type": "Quali",
@@ -82,11 +82,11 @@
       },
       {
         "type": "Race",
-        "startUtc": "2027-11-07T18:00:00.000Z",
-        "endUtc": "2027-11-07T20:00:00.000Z",
+        "startUtc": "2027-11-07T17:00:00.000Z",
+        "endUtc": "2027-11-07T19:00:00.000Z",
         "startLocalDateShort": "Sun, Nov 07",
-        "startLocalTimeShort": "12:00",
-        "startLocalDateTimeShort": "Sun, Nov 07 12:00"
+        "startLocalTimeShort": "11:00",
+        "startLocalDateTimeShort": "Sun, Nov 07 11:00"
       }
     ],
     "shortTitle": "Sao Paulo GP",

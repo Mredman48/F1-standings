@@ -1,7 +1,7 @@
 {
   "header": "2027 Belgian Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T21:14:10.437Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.945Z",
   "season": 2027,
   "round": 12,
   "meetingKey": 1321,
@@ -41,44 +41,44 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 271
+      "startsInDays": 205
     },
     "weekend": {
-      "startUtc": "2027-07-23T10:00:00.000Z",
+      "startUtc": "2027-07-23T11:30:00.000Z",
       "endUtc": "2027-07-25T15:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-07-23T10:00:00.000Z",
-        "endUtc": "2027-07-23T11:00:00.000Z",
+        "startUtc": "2027-07-23T11:30:00.000Z",
+        "endUtc": "2027-07-23T12:30:00.000Z",
         "startLocalDateShort": "Fri, Jul 23",
-        "startLocalTimeShort": "04:00",
-        "startLocalDateTimeShort": "Fri, Jul 23 04:00"
+        "startLocalTimeShort": "05:30",
+        "startLocalDateTimeShort": "Fri, Jul 23 05:30"
       },
       {
         "type": "FP2",
-        "startUtc": "2027-07-23T13:00:00.000Z",
-        "endUtc": "2027-07-23T14:00:00.000Z",
+        "startUtc": "2027-07-23T15:00:00.000Z",
+        "endUtc": "2027-07-23T16:00:00.000Z",
         "startLocalDateShort": "Fri, Jul 23",
-        "startLocalTimeShort": "07:00",
-        "startLocalDateTimeShort": "Fri, Jul 23 07:00"
+        "startLocalTimeShort": "09:00",
+        "startLocalDateTimeShort": "Fri, Jul 23 09:00"
       },
       {
         "type": "FP3",
-        "startUtc": "2027-07-24T10:00:00.000Z",
-        "endUtc": "2027-07-24T11:00:00.000Z",
+        "startUtc": "2027-07-24T10:30:00.000Z",
+        "endUtc": "2027-07-24T11:30:00.000Z",
         "startLocalDateShort": "Sat, Jul 24",
-        "startLocalTimeShort": "04:00",
-        "startLocalDateTimeShort": "Sat, Jul 24 04:00"
+        "startLocalTimeShort": "04:30",
+        "startLocalDateTimeShort": "Sat, Jul 24 04:30"
       },
       {
         "type": "Quali",
-        "startUtc": "2027-07-24T13:00:00.000Z",
-        "endUtc": "2027-07-24T14:00:00.000Z",
+        "startUtc": "2027-07-24T14:00:00.000Z",
+        "endUtc": "2027-07-24T15:00:00.000Z",
         "startLocalDateShort": "Sat, Jul 24",
-        "startLocalTimeShort": "07:00",
-        "startLocalDateTimeShort": "Sat, Jul 24 07:00"
+        "startLocalTimeShort": "08:00",
+        "startLocalDateTimeShort": "Sat, Jul 24 08:00"
       },
       {
         "type": "Race",

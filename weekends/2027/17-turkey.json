@@ -1,7 +1,7 @@
 {
   "header": "2027 Turkish Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-10-30T20:39:54.400Z",
+  "generatedAtUtc": "2026-12-31T05:46:05.949Z",
   "season": 2027,
   "round": 17,
   "meetingKey": 1326,
@@ -41,52 +41,52 @@
       "note": "Using saved map file. No download performed."
     },
     "countdowns": {
-      "startsInDays": 341
+      "startsInDays": 275
     },
     "weekend": {
-      "startUtc": "2027-10-01T08:00:00.000Z",
-      "endUtc": "2027-10-03T13:00:00.000Z"
+      "startUtc": "2027-10-01T10:30:00.000Z",
+      "endUtc": "2027-10-03T14:00:00.000Z"
     },
     "sessions": [
       {
         "type": "FP1",
-        "startUtc": "2027-10-01T08:00:00.000Z",
-        "endUtc": "2027-10-01T09:00:00.000Z",
+        "startUtc": "2027-10-01T10:30:00.000Z",
+        "endUtc": "2027-10-01T11:30:00.000Z",
         "startLocalDateShort": "Fri, Oct 01",
-        "startLocalTimeShort": "02:00",
-        "startLocalDateTimeShort": "Fri, Oct 01 02:00"
+        "startLocalTimeShort": "04:30",
+        "startLocalDateTimeShort": "Fri, Oct 01 04:30"
       },
       {
         "type": "FP2",
-        "startUtc": "2027-10-01T11:00:00.000Z",
-        "endUtc": "2027-10-01T12:00:00.000Z",
+        "startUtc": "2027-10-01T14:00:00.000Z",
+        "endUtc": "2027-10-01T15:00:00.000Z",
         "startLocalDateShort": "Fri, Oct 01",
-        "startLocalTimeShort": "05:00",
-        "startLocalDateTimeShort": "Fri, Oct 01 05:00"
+        "startLocalTimeShort": "08:00",
+        "startLocalDateTimeShort": "Fri, Oct 01 08:00"
       },
       {
         "type": "FP3",
-        "startUtc": "2027-10-02T08:00:00.000Z",
-        "endUtc": "2027-10-02T09:00:00.000Z",
+        "startUtc": "2027-10-02T09:30:00.000Z",
+        "endUtc": "2027-10-02T10:30:00.000Z",
         "startLocalDateShort": "Sat, Oct 02",
-        "startLocalTimeShort": "02:00",
-        "startLocalDateTimeShort": "Sat, Oct 02 02:00"
+        "startLocalTimeShort": "03:30",
+        "startLocalDateTimeShort": "Sat, Oct 02 03:30"
       },
       {
         "type": "Quali",
-        "startUtc": "2027-10-02T11:00:00.000Z",
-        "endUtc": "2027-10-02T12:00:00.000Z",
+        "startUtc": "2027-10-02T13:00:00.000Z",
+        "endUtc": "2027-10-02T14:00:00.000Z",
         "startLocalDateShort": "Sat, Oct 02",
-        "startLocalTimeShort": "05:00",
-        "startLocalDateTimeShort": "Sat, Oct 02 05:00"
+        "startLocalTimeShort": "07:00",
+        "startLocalDateTimeShort": "Sat, Oct 02 07:00"
       },
       {
         "type": "Race",
-        "startUtc": "2027-10-03T11:00:00.000Z",
-        "endUtc": "2027-10-03T13:00:00.000Z",
+        "startUtc": "2027-10-03T12:00:00.000Z",
+        "endUtc": "2027-10-03T14:00:00.000Z",
         "startLocalDateShort": "Sun, Oct 03",
-        "startLocalTimeShort": "05:00",
-        "startLocalDateTimeShort": "Sun, Oct 03 05:00"
+        "startLocalTimeShort": "06:00",
+        "startLocalDateTimeShort": "Sun, Oct 03 06:00"
       }
     ],
     "shortTitle": "Turkish GP",
