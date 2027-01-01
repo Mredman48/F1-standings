@@ -2,7 +2,7 @@
   "header": "2027 race weekends",
   "schemaVersion": 1,
   "season": 2027,
-  "generatedAtUtc": "2027-01-01T18:19:53.781Z",
+  "generatedAtUtc": "2027-01-01T23:20:33.153Z",
   "count": 24,
   "nextRound": 1,
   "latestCompletedRound": null,
@@ -173,11 +173,11 @@
       "title": "Australian GP",
       "meetingKey": 1312,
       "status": "upcoming",
-      "weekendStartUtc": "2027-04-02T01:30:00.000Z",
+      "weekendStartUtc": "2027-04-02T02:30:00.000Z",
       "weekendEndUtc": "2027-04-04T07:00:00.000Z",
       "file": "03-australia.json",
       "url": "https://mredman48.github.io/F1-standings/weekends/2027/03-australia.json",
-      "updatedAtUtc": "2027-01-01T18:19:53.764Z",
+      "updatedAtUtc": "2027-01-01T23:20:33.126Z",
       "shortTitle": "Australian GP",
       "circuit": "Albert Park Circuit",
       "location": {
@@ -207,35 +207,35 @@
       "sessions": [
         {
           "type": "FP1",
-          "startUtc": "2027-04-02T01:30:00.000Z",
-          "endUtc": "2027-04-02T02:30:00.000Z",
+          "startUtc": "2027-04-02T02:30:00.000Z",
+          "endUtc": "2027-04-02T03:30:00.000Z",
           "startLocalDateShort": "Thu, Apr 01",
-          "startLocalTimeShort": "19:30",
-          "startLocalDateTimeShort": "Thu, Apr 01 19:30"
+          "startLocalTimeShort": "20:30",
+          "startLocalDateTimeShort": "Thu, Apr 01 20:30"
         },
         {
           "type": "Sprint Quali",
-          "startUtc": "2027-04-02T05:30:00.000Z",
-          "endUtc": "2027-04-02T06:14:00.000Z",
-          "startLocalDateShort": "Thu, Apr 01",
-          "startLocalTimeShort": "23:30",
-          "startLocalDateTimeShort": "Thu, Apr 01 23:30"
+          "startUtc": "2027-04-02T06:30:00.000Z",
+          "endUtc": "2027-04-02T07:14:00.000Z",
+          "startLocalDateShort": "Fri, Apr 02",
+          "startLocalTimeShort": "00:30",
+          "startLocalDateTimeShort": "Fri, Apr 02 00:30"
         },
         {
           "type": "Sprint",
-          "startUtc": "2027-04-03T01:00:00.000Z",
-          "endUtc": "2027-04-03T02:00:00.000Z",
+          "startUtc": "2027-04-03T02:00:00.000Z",
+          "endUtc": "2027-04-03T03:00:00.000Z",
           "startLocalDateShort": "Fri, Apr 02",
-          "startLocalTimeShort": "19:00",
-          "startLocalDateTimeShort": "Fri, Apr 02 19:00"
+          "startLocalTimeShort": "20:00",
+          "startLocalDateTimeShort": "Fri, Apr 02 20:00"
         },
         {
           "type": "Quali",
-          "startUtc": "2027-04-03T05:00:00.000Z",
-          "endUtc": "2027-04-03T06:00:00.000Z",
-          "startLocalDateShort": "Fri, Apr 02",
-          "startLocalTimeShort": "23:00",
-          "startLocalDateTimeShort": "Fri, Apr 02 23:00"
+          "startUtc": "2027-04-03T06:00:00.000Z",
+          "endUtc": "2027-04-03T07:00:00.000Z",
+          "startLocalDateShort": "Sat, Apr 03",
+          "startLocalTimeShort": "00:00",
+          "startLocalDateTimeShort": "Sat, Apr 03 00:00"
         },
         {
           "type": "Race",
@@ -1537,7 +1537,7 @@
       "weekendEndUtc": "2027-10-31T22:00:00.000Z",
       "file": "20-mexico.json",
       "url": "https://mredman48.github.io/F1-standings/weekends/2027/20-mexico.json",
-      "updatedAtUtc": "2027-01-01T18:19:53.777Z",
+      "updatedAtUtc": "2027-01-01T23:20:33.143Z",
       "shortTitle": "Mexico City GP",
       "circuit": "Autódromo Hermanos Rodríguez",
       "location": {
@@ -1576,7 +1576,7 @@
         {
           "type": "FP2",
           "startUtc": "2027-10-29T21:00:00.000Z",
-          "endUtc": "2027-10-29T22:00:00.000Z",
+          "endUtc": "2027-10-29T21:00:00.000Z",
           "startLocalDateShort": "Fri, Oct 29",
           "startLocalTimeShort": "15:00",
           "startLocalDateTimeShort": "Fri, Oct 29 15:00"
