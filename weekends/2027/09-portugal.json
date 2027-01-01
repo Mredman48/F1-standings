@@ -1,7 +1,7 @@
 {
   "header": "2027 Portuguese Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-31T05:46:05.942Z",
+  "generatedAtUtc": "2027-01-01T01:48:46.108Z",
   "season": 2027,
   "round": 9,
   "meetingKey": 1318,
@@ -116,13 +116,6 @@
       "year": 2020,
       "raceName": "Portuguese Grand Prix"
     },
-    "previousWinner": {
-      "driver": "Lewis Hamilton",
-      "constructor": "Mercedes",
-      "season": 2021,
-      "date": "2021-05-02",
-      "raceName": "Portuguese Grand Prix"
-    },
     "intelligence": [
       "Big elevation changes and many blind corners.",
       "Low wear made a one-stop work in 2020.",
@@ -138,7 +131,31 @@
     "date": "2021-05-02",
     "city": "Portimão"
   },
-  "tyreInfo": null,
+  "tyreInfo": {
+    "round": 9,
+    "raceSlug": "portugal",
+    "title": "Portuguese GP",
+    "season": 2027,
+    "country": "Portugal",
+    "flag": "pt",
+    "raceStart": "2027-06-20T14:00:00.000Z",
+    "compounds": {
+      "soft": null,
+      "medium": null,
+      "hard": null
+    },
+    "trackCharacteristics": {
+      "ratingsSeason": null,
+      "pastYear": null,
+      "traction": null,
+      "tyreStress": null,
+      "asphaltGrip": null,
+      "braking": null,
+      "asphaltAbrasion": null,
+      "lateral": null,
+      "trackEvolution": null
+    }
+  },
   "racePreview": null,
   "startingGrids": [],
   "penaltyDocs": {},

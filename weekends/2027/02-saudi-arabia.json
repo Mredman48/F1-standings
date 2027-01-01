@@ -1,7 +1,7 @@
 {
   "header": "2027 Saudi Arabian Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-31T05:46:05.935Z",
+  "generatedAtUtc": "2027-01-01T01:48:46.105Z",
   "season": 2027,
   "round": 2,
   "meetingKey": 1311,
@@ -118,8 +118,7 @@
       "longestStraightKm": 0.9,
       "averageSpeed": "High",
       "raceLaps": null,
-      "raceDistance": null,
-      "trackLength": "6.174 km"
+      "raceDistance": null
     },
     "raceLapRecord": {
       "time": "1:30.734",
@@ -127,17 +126,34 @@
       "constructor": "Mercedes",
       "year": 2021,
       "raceName": "Saudi Arabian Grand Prix"
-    },
-    "previousWinner": {
-      "driver": "Oscar Piastri",
-      "constructor": "McLaren",
-      "season": 2025,
-      "date": "2025-04-20",
-      "raceName": "Saudi Arabian Grand Prix"
     }
   },
   "previousWinner": null,
-  "tyreInfo": null,
+  "tyreInfo": {
+    "round": 2,
+    "raceSlug": "saudi-arabia",
+    "title": "Saudi Arabian GP",
+    "season": 2027,
+    "country": "Saudi Arabia",
+    "flag": "sa",
+    "raceStart": "2027-03-21T18:00:00.000Z",
+    "compounds": {
+      "soft": null,
+      "medium": null,
+      "hard": null
+    },
+    "trackCharacteristics": {
+      "ratingsSeason": null,
+      "pastYear": null,
+      "traction": null,
+      "tyreStress": null,
+      "asphaltGrip": null,
+      "braking": null,
+      "asphaltAbrasion": null,
+      "lateral": null,
+      "trackEvolution": null
+    }
+  },
   "racePreview": null,
   "startingGrids": [],
   "penaltyDocs": {},

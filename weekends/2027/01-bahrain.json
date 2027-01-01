@@ -1,7 +1,7 @@
 {
   "header": "2027 Bahrain Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-31T05:46:05.933Z",
+  "generatedAtUtc": "2027-01-01T01:48:46.104Z",
   "season": 2027,
   "round": 1,
   "meetingKey": 1310,
@@ -109,13 +109,6 @@
       "trackLength": "5.412 km",
       "longestStraightKm": 1.09
     },
-    "previousWinner": {
-      "driver": "Oscar Piastri",
-      "constructor": "Mclaren",
-      "season": 2025,
-      "date": "2025-04-13",
-      "raceName": "Bahrain Grand Prix"
-    },
     "raceLapRecord": {
       "time": "1:31.447",
       "driver": "Pedro de la Rosa",
@@ -143,7 +136,31 @@
     "constructor": "McLaren",
     "date": "2025-04-13"
   },
-  "tyreInfo": null,
+  "tyreInfo": {
+    "round": 1,
+    "raceSlug": "bahrain",
+    "title": "Bahrain GP",
+    "season": 2027,
+    "country": "Bahrain",
+    "flag": "bh",
+    "raceStart": "2027-03-14T15:00:00.000Z",
+    "compounds": {
+      "soft": null,
+      "medium": null,
+      "hard": null
+    },
+    "trackCharacteristics": {
+      "ratingsSeason": null,
+      "pastYear": null,
+      "traction": null,
+      "tyreStress": null,
+      "asphaltGrip": null,
+      "braking": null,
+      "asphaltAbrasion": null,
+      "lateral": null,
+      "trackEvolution": null
+    }
+  },
   "racePreview": null,
   "startingGrids": [],
   "penaltyDocs": {},

@@ -1,7 +1,7 @@
 {
   "header": "2027 Turkish Grand Prix 2027 weekend",
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-31T05:46:05.949Z",
+  "generatedAtUtc": "2027-01-01T01:48:46.111Z",
   "season": 2027,
   "round": 17,
   "meetingKey": 1326,
@@ -116,13 +116,6 @@
       "year": 2005,
       "raceName": "Turkish Grand Prix"
     },
-    "previousWinner": {
-      "driver": "Valtteri Bottas",
-      "constructor": "Mercedes",
-      "season": 2021,
-      "date": "2021-10-10",
-      "raceName": "Turkish Grand Prix"
-    },
     "intelligence": [
       "Turn 8 is a fast four-apex left-hander.",
       "Turn 8’s heavy loads drive high tyre wear.",
@@ -145,7 +138,31 @@
     "country": "Turkey",
     "raceName": "Turkish Grand Prix"
   },
-  "tyreInfo": null,
+  "tyreInfo": {
+    "round": 17,
+    "raceSlug": "turkey",
+    "title": "Turkish GP",
+    "season": 2027,
+    "country": "Türkiye",
+    "flag": "tr",
+    "raceStart": "2027-10-03T12:00:00.000Z",
+    "compounds": {
+      "soft": null,
+      "medium": null,
+      "hard": null
+    },
+    "trackCharacteristics": {
+      "ratingsSeason": null,
+      "pastYear": null,
+      "traction": null,
+      "tyreStress": null,
+      "asphaltGrip": null,
+      "braking": null,
+      "asphaltAbrasion": null,
+      "lateral": null,
+      "trackEvolution": null
+    }
+  },
   "racePreview": null,
   "startingGrids": [],
   "penaltyDocs": {},
